@@ -27,6 +27,15 @@ Melalui portal resmi JakPreneur, masyarakat dan pelaku UMKM dapat secara langsun
 
 ---
 
+## 👨‍💻 Informasi Portofolio & Kontribusi
+
+- **Periode Kontribusi**: 2024
+- **Peran**: Software Engineer / Fullstack Developer
+- **Ruang Lingkup**: Pengembangan & Pemeliharaan Sistem Informasi JakPreneur (Dinas PPKUKM Pemprov DKI Jakarta)
+- **Status Project**: *Archived Portfolio* (Kontribusi aktif hingga tahun 2024)
+
+---
+
 ## 📸 Tampilan Portal (Preview)
 
 Berikut adalah gambaran antarmuka portal utama JakPreneur:
