@@ -1,0 +1,136 @@
+<template>
+  <div>
+    <ve-loading :active="loading" :is-full-screen="false" spinner="spinner" color="#f46a46" size="65"></ve-loading>
+    <b-card v-if="noActivePKT" v-cloak>
+      <b-row class="justify-content-center text-center">
+        <b-col>
+          <p class="display-4">Tidak ada Program PKT aktif yang anda ikuti</p>
+          <b-button
+            :to="{name: 'peserta_pendaftaran_create'}"
+            variant="primary"
+            class="mt-5"
+          >Ikut Program PKT</b-button>
+        </b-col>
+      </b-row>
+    </b-card>
+    <div v-if="kelompokSasaran.length > 0">
+      <b-card
+        v-for="ks in kelompokSasaran"
+        :key="ks.id"
+        :bg-variant="ks.active ? 'light' : 'secondary'"
+        :text-variant="ks.active ? 'dark' : 'white'"
+        footer-text-variant="light"
+      >
+        <template slot="header">
+          <div class="d-flex w-100 justify-content-between">
+            <h3>
+              <i class="fe fe-chevrons-right"></i>
+              {{ ks.kelompok_sasaran.nama }} untuk periode {{ ks.periode }}
+            </h3>
+            <span class="badge badge-success">{{ ks.status }}</span>
+          </div>
+        </template>
+        <b-row fluid>
+          <b-col md="12">
+            <p class="card-text">{{ ks.profil.keterangan }}</p>
+          </b-col>
+          <b-col md="12">
+            <b-btn v-b-toggle="'profil'+ks.id" variant="info" class="btn-pill my-1">
+              Profil Peserta
+              <i class="fe fe-chevrons-down"></i>
+            </b-btn>
+            <b-collapse :id="'profil'+ks.id" class="mt-2">
+              <b-card text-variant="dark">
+                <component
+                  :is="ks.kelompok_sasaran.jenis_profil"
+                  :model="ks.profil"
+                  :readonly="true"
+                ></component>
+              </b-card>
+            </b-collapse>
+          </b-col>
+          <b-col md="12">
+            <b-btn v-b-toggle="'tahapan'+ks.id" variant="info" class="btn-pill my-1">
+              Tahapan yang harus diikuti
+              <i class="fe fe-chevrons-down"></i>
+            </b-btn>
+            <b-collapse :id="'tahapan'+ks.id" class="mt-2">
+              <b-card text-variant="dark">
+                <ul>
+                  <li v-for="t in ks.kelompok_sasaran.tahapans" :key="t.urutan">
+                    {{ t.nama }}
+                    <b-badge>{{ t.aktifitas }} aktifitas</b-badge>
+                  </li>
+                </ul>
+              </b-card>
+            </b-collapse>
+          </b-col>
+        </b-row>
+        <template slot="footer">
+          <p class="card-text text-dark">Tahapan Aktif Saat Ini: <span class="font-weight-bold" v-text="tahapanAktif(ks.peserta_tahapan)"></span></p>
+        </template>
+      </b-card>
+    </div>
+  </div>
+</template>
+
+<script>
+import ProfilMencariKerja from '../parts/ProfilMencariKerja'
+import ProfilMulaiUsaha from '../parts/ProfilMulaiUsaha'
+import ProfilMeningkatkanUsaha from '../parts/ProfilMeningkatkanUsaha'
+import _ from 'lodash'
+
+export default {
+  name: 'PendaftaranList',
+  components: {
+    ProfilMencariKerja,
+    ProfilMulaiUsaha,
+    ProfilMeningkatkanUsaha
+  },
+  data() {
+    return {
+      loading: false,
+      kelompokSasaran: []
+    }
+  },
+  computed: {
+    noActivePKT: function() {
+      if (this.kelompokSasaran.length == 0) return true
+      let active = this.kelompokSasaran.filter(item => {
+        return item.active
+      })
+      return this.kelompokSasaran.length == 0 ? true : false
+    }
+  },
+  created() {
+    this.fetchData()
+  },
+  methods: {
+    async fetchData() {
+      this.loading = true
+      try {
+        let { data } = await this.$http.get(
+          this.$app.route('admin.peserta-profil.kelompok_sasaran')
+        )
+
+        this.kelompokSasaran = data
+        this.loading = false
+      } catch (error) {
+        this.loading = false
+      }
+    },
+    tahapanAktif(pt) {
+      if (pt.length == 0) return "Belum Ada"
+      let asc = _.sortBy(pt, a => a.tahapan.urutan)
+      let last = _.last(asc)
+      return last.tahapan.nama + ' dengan status ' + _.toUpper(last.status)
+
+      // let tahapan = pt.map(a => a.tahapan)
+      // let asc = _.sortBy(tahapan, a => a.urutan)
+      // let last = _.last(asc)
+      // return last.nama
+    }
+  }
+}
+</script>
+

@@ -1,0 +1,2 @@
+(window.webpackJsonp=window.webpackJsonp||[]).push([[28],{kXcU:function(n,a,e){"use strict";e.r(a);var r={name:"DashboardPendamping",components:{DashboardJakpreneur:e("wBEZ").default}},o=e("KHd+"),s=Object(o.a)(r,(function(){var n=this._self._c;return n("div",[n("dashboard-jakpreneur")],1)}),[],!1,null,null,null);a.default=s.exports}}]);
+//# sourceMappingURL=28.38f1250282897d9bccfa.js.map

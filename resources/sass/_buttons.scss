@@ -1,0 +1,54 @@
+.btn-facebook {
+  @include button-variant(#365899, #365899);
+}
+
+.btn-twitter {
+  @include button-variant(#1DA1F2, #1DA1F2);
+}
+
+.btn-google {
+  @include button-variant(#DB4437, #DB4437);
+}
+
+.btn-linkedin {
+  @include button-variant(#0077B5, #0077B5);
+}
+
+.btn-github {
+  @include button-variant(#24292E, #24292E);
+}
+
+.btn-bitbucket {
+  @include button-variant(#253858, #253858);
+}
+
+.btn-blue {
+  @include button-variant(#007bff, #007bff);
+}
+.btn-indigo {
+  @include button-variant(#fd7e14, #fd7e14);
+}
+.btn-purple {
+  @include button-variant(#6f42c1, #6f42c1);
+}
+.btn-pink {
+  @include button-variant(#e83e8c, #e83e8c);
+}
+.btn-red {
+  @include button-variant(#dc3545, #dc3545);
+}
+.btn-orange {
+  @include button-variant(#fd7e14, #fd7e14);
+}
+.btn-yellow {
+  @include button-variant(#ffc107, #ffc107);
+}
+.btn-green {
+  @include button-variant(#28a745, #28a745);
+}
+.btn-teal {
+  @include button-variant(#20c997, #20c997);
+}
+.btn-cyan {
+  @include button-variant(#17a2b8, #17a2b8);
+}

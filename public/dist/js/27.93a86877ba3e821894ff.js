@@ -1,0 +1,2 @@
+(window.webpackJsonp=window.webpackJsonp||[]).push([[27],{GNdb:function(n,a,o){"use strict";o.r(a);var s={name:"DashboardAdmin",components:{DashboardPkt:o("a6m9").a}},t=o("KHd+"),d=Object(t.a)(s,(function(){var n=this._self._c;return n("div",[n("dashboard-pkt")],1)}),[],!1,null,null,null);a.default=d.exports}}]);
+//# sourceMappingURL=27.93a86877ba3e821894ff.js.map

@@ -1,0 +1,51 @@
+/***********************************************************************
+**														              **
+**         POLO Html5 Template		   								  **
+**         Author: INSPIRO MEDIA								      **
+**		   URL: http://www.inspiro-media.com						  **
+**														              **
+************************************************************************/
+
+/*  Core */
+@import '../scss/variables';
+@import '../scss/fonts';
+
+@import '../scss/layout';
+@import '../scss/typography';
+
+/*  Content & Layout */
+// @import '../scss/topbar';
+@import '../scss/header';
+// @import "../scss/sliders";
+@import '../scss/page-title';
+@import '../scss/content';
+@import '../scss/grid';
+// @import '../scss/portfolio';
+@import '../scss/blog';
+// @import '../scss/comments';
+// @import '../scss/shop';
+// @import '../scss/forum';
+
+/*  Helpers */
+@import '../scss/helpers';
+
+/*  Shortcodes */
+// @import '../scss/elements';
+@import '../scss/elements/buttons';
+@import '../scss/elements/headings';
+// @import '../scss/elements/forms';
+@import '../scss/elements/elements-extras';
+@import '../scss/elements/parallax';
+
+/*  Footer */
+@import '../scss/footer';
+
+/*  Widgets */
+// @import '../scss/widgets';
+
+// @import '../scss/preloaders';
+
+/*  Extras */
+@import '../scss/extras';
+
+@import '../scss/colors';

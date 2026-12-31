@@ -1,0 +1,20 @@
+<svg width="64" height="64" xmlns="http://www.w3.org/2000/svg">
+
+ <g>
+  <title>background</title>
+  <rect fill="none" id="canvas_background" height="402" width="582" y="-1" x="-1"/>
+ </g>
+ <g>
+  <title>Layer 1</title>
+  <path fill="#ffffff" id="svg_2" d="m59,29l0,-4l-22,0l0,4l-4,0l0,34l30,0l0,-34l-4,0zm-20,-2l18,0l0,2l-18,0l0,-2zm14,24l0,10l-10,0l0,-10l10,0zm8,10l-6,0l0,-10l2,0l0,-2l-18,0l0,2l2,0l0,10l-6,0l0,-30l26,0l0,30z"/>
+  <path fill="#ffffff" id="svg_3" d="m47,33l-10,0l0,6l10,0l0,-6zm-2,4l-6,0l0,-2l6,0l0,2z"/>
+  <path fill="#ffffff" id="svg_4" d="m59,33l-10,0l0,6l10,0l0,-6zm-2,4l-6,0l0,-2l6,0l0,2z"/>
+  <path fill="#ffffff" id="svg_5" d="m47,41l-10,0l0,6l10,0l0,-6zm-2,4l-6,0l0,-2l6,0l0,2z"/>
+  <path fill="#ffffff" id="svg_6" d="m59,41l-10,0l0,6l10,0l0,-6zm-2,4l-6,0l0,-2l6,0l0,2z"/>
+  <path fill="#ffffff" id="svg_7" d="m27,37l-22,0l0,4l-4,0l0,22l30,0l0,-22l-4,0l0,-4zm-20,2l18,0l0,2l-18,0l0,-2zm14,16l0,6l-10,0l0,-6l10,0zm8,6l-6,0l0,-6l2,0l0,-2l-18,0l0,2l2,0l0,6l-6,0l0,-18l26,0l0,18z"/>
+  <path fill="#ffffff" id="svg_8" d="m15,45l-10,0l0,6l10,0l0,-6zm-2,4l-6,0l0,-2l6,0l0,2z"/>
+  <path fill="#ffffff" id="svg_9" d="m27,45l-10,0l0,6l10,0l0,-6zm-2,4l-6,0l0,-2l6,0l0,2z"/>
+  <path fill="#ffffff" id="svg_10" d="m24,21.414l6,6l9.047,-9.047c1.996,2.799 5.261,4.633 8.953,4.633c6.065,0 11,-4.935 11,-11s-4.935,-11 -11,-11s-11,4.935 -11,11c0,1.634 0.368,3.181 1.01,4.576l-8.01,8.01l-6,-6l-15.707,15.707l1.414,1.414l14.293,-14.293zm24,-18.414c4.962,0 9,4.038 9,9s-4.038,9 -9,9s-9,-4.038 -9,-9s4.038,-9 9,-9z"/>
+  <text font-weight="bold" stroke="null" transform="matrix(0.38828850010973776,0,0,0.39821233281758595,27.667964888394835,-2.517886272749605) " xml:space="preserve" text-anchor="start" font-family="'Trebuchet MS', Gadget, sans-serif" font-size="24" id="svg_11" y="42.826489" x="36.89275" stroke-opacity="null" stroke-width="0" fill="#ffffff">Rp</text>
+ </g>
+</svg>

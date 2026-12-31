@@ -1,0 +1,213 @@
+<template>
+  <div>
+    <ve-loading :active="loading" :is-full-screen="false" spinner="spinner" color="#f46a46" size="65"></ve-loading>
+    <b-card v-if="belumAdaPendampingan" v-cloak>
+      <b-row class="justify-content-center text-center">
+        <b-col>
+          <p class="display-4">Belum ada tahapan pendampingan yang anda ikuti</p>
+        </b-col>
+      </b-row>
+    </b-card>
+    <div v-if="!belumAdaPendampingan">
+      <b-card
+        v-for="tahap in pesertaTahapan"
+        :key="tahap.id"
+        :bg-variant="tahap.status == 'validasi_diterima' ? 'light' : 'secondary'"
+        :text-variant="tahap.status == 'validasi_diterima' ? 'dark' : 'light'"
+      >
+        <template slot="header">
+          <div class="d-flex w-100 justify-content-between">
+            <h3>
+              <i class="fe fe-chevrons-right"></i>
+              {{ tahap.nama }}
+            </h3>
+            <b-badge>{{ tahap.status }}</b-badge>
+          </div>
+        </template>
+        <b-row>
+          <b-col md="6">Verifikasi Pendamping</b-col>
+          <b-col md="6">Validasi Kasatpel</b-col>
+        </b-row>
+      </b-card>
+    </div>
+    <div v-if="!belumAdaPendampingan">
+      <b-card>
+        <template slot="header">
+          <h3 class="card-title">Daftar Aktifitas</h3>
+          <div class="card-options">
+            <b-button
+              size="sm"
+              variant="success"
+              class="btn-pill"
+              v-b-tooltip.hover
+              title="Refresh Data"
+              @click.stop="onContextChanged"
+            >
+              <i class="fe fe-refresh-cw"></i>
+            </b-button>
+          </div>
+        </template>
+        <b-datatable
+          ref="datasource"
+          @context-changed="onContextChanged"
+          search-route="admin.peserta_pendampingan.search_aktifitas"
+          :length-change="false"
+          :paging="true"
+          :infos="false"
+          :search="true"
+          :export-data="false"
+        >
+          <b-table
+            ref="datatable"
+            striped
+            bordered
+            show-empty
+            responsive
+            no-local-sorting
+            :empty-text="$t('labels.datatables.no_results')"
+            :empty-filtered-text="$t('labels.datatables.no_matched_results')"
+            :fields="fields"
+            :items="dataLoadProvider"
+            sort-by="created_at"
+            :sort-desc="true"
+            v-model="showedItems"
+          >
+            <template slot="HEAD_checkbox" slot-scope="data">
+              <b-form-checkbox :value="true" @click.native.stop @change="checkedAll($event)"></b-form-checkbox>
+            </template>
+            <template slot="checkbox" slot-scope="row">
+              <b-form-checkbox class="selector" :value="row.item.id" v-model="selected"></b-form-checkbox>
+            </template>
+            <template slot="nama" slot-scope="row">
+              <router-link
+                v-if="row.item.can_edit"
+                :to="{name: 'kasatpel_edit', params: {id: row.item.slug_path}}"
+                v-text="row.value"
+              ></router-link>
+              <span v-else v-text="row.value"></span>
+            </template>
+            <template slot="nrk" slot-scope="row">
+              <span v-text="row.value"></span>
+            </template>
+            <template slot="active" slot-scope="row">
+              <c-switch :checked="row.value" @change="onActiveToggle(row.item.slug_path)"></c-switch>
+            </template>
+            <template slot="created_at" slot-scope="row">{{ row.item.created_at }}</template>
+            <template slot="actions" slot-scope="row">
+              <b-button
+                v-if="row.item.can_view"
+                size="sm"
+                variant="secondary"
+                :to="{name: 'peserta_pendampingan_create', params: {id: row.item.slug_path}}"
+                v-b-tooltip.hover
+                title="Update Realisasi Aktifitas"
+                class="mr-1"
+              >
+                <i class="fe fe-edit"></i>
+              </b-button>
+            </template>
+          </b-table>
+        </b-datatable>
+      </b-card>
+    </div>
+  </div>
+</template>
+
+<script>
+import UploadFile from '../parts/UploadFile'
+
+export default {
+  name: 'PedampinganList',
+  components: {
+    UploadFile
+  },
+  data() {
+    return {
+      loading: false,
+      pesertaTahapan: [],
+      fields: [
+        { key: 'actions', label: this.$t('labels.actions'), class: 'nowrap' },
+        { key: 'checkbox' },
+        {
+          key: 'active',
+          label: 'Aktif',
+          class: 'text-center',
+          sortable: true
+        },
+        {
+          key: 'nama',
+          label: 'Nama Lengkap',
+          sortable: true
+        },
+        {
+          key: 'idphl',
+          label: 'ID PHL',
+          class: 'text-center',
+          sortable: true
+        },
+        {
+          key: 'nama_skpd',
+          label: 'SKPD',
+          class: 'text-left',
+          sortable: true
+        },
+        {
+          key: 'email',
+          label: 'Email',
+          class: 'text-center',
+          sortable: true
+        },
+        {
+          key: 'ponsel',
+          label: 'Telepon',
+          class: 'text-center',
+          sortable: true
+        },
+        {
+          key: 'jumlah_peserta',
+          label: 'Jumlah Peserta',
+          class: 'text-center',
+          sortable: true
+        },
+        {
+          key: 'created_at',
+          label: 'Tanggal Didaftarkan',
+          class: 'text-center',
+          sortable: true
+        }
+      ]
+    }
+  },
+  computed: {
+    belumAdaPendampingan: function() {
+      if (this.pesertaTahapan.length == 0) return true
+      return false
+    }
+  },
+  created() {
+    this.fetchData()
+  },
+  methods: {
+    dataLoadProvider(ctx) {
+      return this.$refs.datasource.loadData(ctx.sortBy, ctx.sortDesc)
+    },
+    onContextChanged() {
+      return this.$refs.datatable.refresh()
+    },
+    async fetchData() { //ambil semua tahapan pendampingan peserta tersebut
+      this.loading = true
+      try {
+        let { data } = await this.$http.get(
+          this.$app.route('admin.peserta-pendampingan.tahapan_all')
+        )
+
+        this.pesertaTahapan = data
+        this.loading = false
+      } catch (error) {
+        this.loading = false
+      }
+    }
+  }
+}
+</script>
+

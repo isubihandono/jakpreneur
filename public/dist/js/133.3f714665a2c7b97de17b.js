@@ -1,0 +1,2 @@
+(window.webpackJsonp=window.webpackJsonp||[]).push([[133],{bVmb:function(a,n,s){"use strict";s.r(n);var t={name:"DashboardKasatpel",components:{DashboardPkt:s("a6m9").a}},o=s("KHd+"),e=Object(o.a)(t,(function(){var a=this._self._c;return a("div",[a("dashboard-pkt")],1)}),[],!1,null,null,null);n.default=e.exports}}]);
+//# sourceMappingURL=133.3f714665a2c7b97de17b.js.map

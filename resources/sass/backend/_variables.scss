@@ -1,0 +1,65 @@
+// Breadcrumbs
+$breadcrumb-bg: #fff;
+$breadcrumb-margin-bottom: 1.5rem;
+
+$input-line-height: 1.5;
+$input-line-height-sm: 1.5;
+$input-line-height-lg: 1.5;
+$btn-line-height: 1.5;
+$btn-line-height-sm: 1.5;
+$btn-line-height-lg: 1.5;
+
+$custom-select-padding-y: .375rem;
+$custom-select-padding-x: .75rem;
+
+$navbar-height:                       55px !default;
+$navbar-brand-width:                  255px !default;
+$sidebar-width:                       290px !default;
+$mobile-sidebar-width:                220px !default;
+$sidebar-minimized-width:             70px !default;
+$sidebar-compact-width:               150px !default;
+$sidebar-minimizer-height:            70px !default;
+$aside-menu-width:                    250px !default;
+$sidebar-bg: #fff !default;
+$sidebar-nav-dropdown-bg: #fff !default;
+$sidebar-nav-dropdown-color: #fff !default;
+$sidebar-nav-link-disabled-color: #fff !default;
+$sidebar-nav-link-hover-bg: #fff !default;
+
+$brand-color: rgb(244, 106, 70);
+
+$box-shadow-color : rgba(151, 163, 184, 1);
+$box-shadow-smooth-color : rgba(151, 163, 184, .5);
+$box-shadow-hover-color : rgba(151, 163, 184, .5);
+
+$box-shadow-sm : 0px 25px 15px -25px $box-shadow-color;
+$box-shadow-md : 0px 25px 25px -25px $box-shadow-color;
+$box-shadow-lg : 0px 25px 35px -25px $box-shadow-color;
+
+// smooth/sharper shadows
+$box-shadow-smooth-sm : 0px 5px 4px -5px $box-shadow-smooth-color,
+0px 15px 8px -15px $box-shadow-smooth-color,
+0px 25px 12px -25px $box-shadow-smooth-color;
+
+$box-shadow-smooth-md : 0px 5px 6px -5px $box-shadow-smooth-color,
+0px 15px 12px -15px $box-shadow-smooth-color,
+0px 25px 18px -25px $box-shadow-smooth-color;
+
+$box-shadow-smooth-lg : 0px 5px 8px -5px $box-shadow-smooth-color,
+0px 15px 16px -15px $box-shadow-smooth-color,
+0px 25px 32px -25px $box-shadow-smooth-color;
+
+// long shadow
+$box-shadow-long : 0px 10px 0px -10px $box-shadow-smooth-color,
+0px 20px 10px -20px $box-shadow-smooth-color,
+0px 30px 20px -25px $box-shadow-smooth-color,
+0px 40px 30px -30px $box-shadow-smooth-color,
+0px 50px 50px -35px $box-shadow-smooth-color;
+
+// hover default
+$box-shadow-hover-sm : 0px 10px 10px -10px $box-shadow-hover-color;
+$box-shadow-hover-md : 0px 10px 20px -10px $box-shadow-hover-color;
+$box-shadow-hover-lg : 0px 10px 30px -10px $box-shadow-hover-color;
+
+$white:rgb(255, 255, 255);
+$radius: 10px;

@@ -1,0 +1,2 @@
+(window.webpackJsonp=window.webpackJsonp||[]).push([[135],{ZwhP:function(n,a,o){"use strict";o.r(a);var s={name:"DashboardPimpinan",components:{DashboardPkt:o("a6m9").a}},t=o("KHd+"),e=Object(t.a)(s,(function(){var n=this._self._c;return n("div",[n("dashboard-pkt")],1)}),[],!1,null,null,null);a.default=e.exports}}]);
+//# sourceMappingURL=135.d1c482e7144681463ea3.js.map

@@ -1,0 +1,61 @@
+# DEVELOPMENT
+
+## REKRUTMEN PENDAMPING
+### BACKEND
+  ✔ upload pengumuman pada tiap tahapan seleksi dibuat action terpisah. @done (10/14/2019, 10:41:32 AM)
+  ✔ satu user hanya boleh ikut satu seleksi di satu tahun anggaran. @done (10/14/2019, 11:37:59 AM)
+  ✔ tambahkan tabel pendamping history utk menyimpan data pengalaman sebagai pendamping @done (10/14/2019, 10:38:25 PM)
+  ✔ tampilkan history di profil peserta seleksi baik sebagai masyarakat maupun pendamping. @done (10/14/2019, 10:38:30 PM)
+  ✔ penilaian kelulusan tiap tahapan bisa dilakukan sejak tanggal mulai hingga upload pengumuman @done (10/16/2019, 11:11:54 PM)
+  ✔ tambah field partisipan_rekrutmen di tabel users, defaultnya false dan di isi true jika mendaftar sebagai partisipan @done (10/18/2019, 4:37:27 PM)
+  ✔ pisahkan form pendaftaran pkt dan pendaftaran partisipan REKRUTMEN @done (10/21/2019, 7:17:38 PM)
+  ✔ Saat mendaftar user baru dari daftar seleksi, tandai flag sebagai user partisipan seleksi, lalu otomatis didaftarkan di seleksi yang dimaksud. @done (10/21/2019, 7:18:04 PM)
+  ✔ setelah login jika user sedang/sudah ikut seleksi maka bisa memilih login sebagi masyarakat/pendamping atau partisipan seleksi @done (10/22/2019, 1:12:22 AM)
+
+  ✔ saat store pendaftaran seleksi kirim notifikasi email ke partisipan @done (10/21/2019, 7:17:30 PM)
+
+  ✔ tanggal mulai dan tanggal selesai tahapan seleksi harus tidak melebihi tanggal ditampilkan dan selesai ditampilkan @done (10/18/2019, 4:37:30 PM)
+
+  ✔ form penilaian pendamping oleh kasatpel masing2. @done (10/21/2019, 1:54:40 AM)
+  ✔ crud item penilaian oleh admin pusat @done (10/18/2019, 4:53:07 PM)
+
+  ✔ saat input pendamping baru maka tambahkan juga di history @done (10/18/2019, 4:52:51 PM)
+  ✔ edit profil pendamping di my profil, ambil profil dari dukcapil @done (10/24/2019, 1:20:06 PM)
+  ✔ avatar klik ke my profil @done (10/22/2019, 8:27:02 PM)
+  ✔ tambah tanggal mulai dan selesai kontrak di profil pendamping @done (10/20/2019, 11:40:35 AM)
+
+
+## PKT WEB
+### FRONTEND
+  ✔ Katalog yang diinput peserta ditampilkan di frontend @done (10/28/2019, 9:32:38 PM)
+
+
+### BACKEND
+  ✔ Tahapan tidak harus berurutan, dilepas syarat harus sudah selesai tahapan sebelumnya @done (10/22/2019, 8:27:28 PM)
+  ✔ Verifikasi pendaftaran, set jadwal pelatihan/angkatan, dan seting pendamping jg jadi satu paket wajib semua peserta @done (10/22/2019, 10:13:40 PM)
+
+
+### BUG FIX
+  ✘ saat pendamping mendaftar seleksi tombol ceklis sudah di klik tapi tidak tampil tombol save @cancelled (11/28/2019, 2:45:02 PM)
+  ✘ tidak ada tombol hapus di daftar partisipan (jika tahapan pendaftaran belum lewat maka bisa dihapus oleh admin skpd) @cancelled (12/1/2019, 7:24:12 PM)
+  ✔ tahapan terakhir jumlah partisipan menjadi sama dengan tahapan pendaftaran @done (12/1/2019, 7:23:52 PM)
+  ✔ status partisipan tetap menunggu padahal sudah lulus pendaftaran @done (12/1/2019, 7:23:46 PM)
+  ✘ saat mendaftar seleksi dari frontend langsung didaftarkan padahal belum klik ceklis mendaftar @cancelled (11/28/2019, 3:36:19 PM)
+
+### IMPROVEMENT
+  ✔ saat store tambah pendamping dari epjlp maka profil lengkap diambil juga dari api dukcapil menggunakan nik @done(21-01-27 16:10)
+  ✔ ubah schema direktori media library untuk menghindari 32k limit dari filesistem @done (12/5/2019, 12:42:10 PM)
+  ✔ saat store tambah pendamping di tambahkan pula histori pendampingan @done (10/21/2019, 7:20:29 PM)
+  ✔ update lihat profil pendamping oleh kasatpel tambahkan histori pendampingan @done (10/24/2019, 1:20:14 PM)
+
+
+## DEVELOPMENT 2020
+### TAHAPAN
+-- tahapan peserta dicreate saat peserta input data tahapan
+☐ tahapan pendaftaran dicreate saat pendaftaran kelompok sasaran dan set statusnya tervalidasi
+☐ tahapan pelatihan dicreate saat pendamping set absensi peserta status_absensi=hadir dan statusnya tervalidasi
+☐ tahapan pendampingan dicreate saat pendamping set absensi pendampingan peserta status_absensi=hadir dan statusnya tervalidasi
+☐ tahapan perizinan dicreate saat cek perizinan dan ada perizinan ptspnya
+☐ tahapan pemasaran dicreate saat terkonfirmasi mengikuti event pemasaran
+☐ tahapan pelaporan keuangan dicreate saat input data laporan kuangan terverifikasi
+☐ tahapan permodalan dicreate saat input data permohonan permodalan terverifikasi

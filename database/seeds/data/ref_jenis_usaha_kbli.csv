@@ -1,0 +1,625 @@
+"ID","KODE_KATEGORI","KATEGORI","JENIS_USAHA","RINCIAN","KODE_KBLI","TINGKAT_RESIKO","PERIZINAN_USAHA","PERSYARATAN","MASA_BERLAKU","KEWENANGAN","KEWAJIBAN","CREATED_BY","UPDATED_BY","CREATED_AT","UPDATED_AT","KETERANGAN","ORDER"
+"1","C","Industri","Rumah Potong dan Pengepakan Daging","kegiatan rumah potong hewan berkaitan kegiatan pemotongan, pengulitan, pembersihan dan pengepakan daging bukan unggas, kegiatan pengurusan hasil sampingan, seperti produksi kulit dan jangat dari tempat pemotongan hewan termasuk fellmongery, penjemuran tulang, pengolahan sisaan atau kotoran hewan, penyortiran wol dan bulu dan pembersihan lemak.","10110","Menengah Tinggi","Sertifikat Standar",,"Berlaku selama pelaku usaha menjalankan kegiatan usaha","Bupati/Walikota","1. Memiliki layout/desain bangun.
+2. Memiliki rancangan sistem pengeloaan limbah.
+3. Pelaporan maksimal 5 tahun
+4. Pemenuhan Komitmen untuk izin usaha RPH berupa pernyataan mempunyai tenaga: Dokter hewan sebagai pelaksana dan penanggung jawab teknis kesehatan masyarakat veteriner; Pemeriksa daging; dan Juru Sembelih Halal.
+5. Pemenuhan komitmen untuk penerapan jaminan keamanan produk hewan (NKV).
+6. Penjelasan lebih rinci dapat dilihat pada Peraturan Menteri Pertanian Nomor 15 Tahun 2021
+7. Wajib memenuhi standar NKV Level I untuk unit usaha yang produknya akan diekspor.
+8. Wajib memenuhi standar NKV minimal Level II untuk unit usaha yang produknya akan dilalulintaskan antar provinsi.",,,,,"KEGIATAN RUMAH POTONG DAN PENGEPAKAN DAGING BUKAN UNGGAS",
+"2","C","Industri","Rumah Potong dan Pengepakan Unggas","Kegiatan operasional rumah potong unggas dan pengepakan daging unggas, termasuk kegiatan pengurusan hasil sampingan, seperti pemrosesan sisa atau kotoran unggas, pementangan kulit, penyortiran bulu dan pembersihan lemak.","10120","Menengah Tinggi","Sertifikat Standar",,"Berlaku selama pelaku usaha menjalankan kegiatan usaha","Bupati/Walikota","Memiliki layout/desain bangun.
+Memiliki rancangan sistem pengeloaan limbah.
+Pelaporan maksimal 5 tahun
+Pemenuhan Komitmen untuk izin usaha RPH berupa pernyataan mempunyai tenaga: Dokter hewan sebagai pelaksana dan penanggung jawab teknis kesehatan masyarakat veteriner; Pemeriksa daging; dan Juru Sembelih Halal.
+Pemenuhan komitmen untuk penerapan jaminan keamanan produk hewan (NKV).
+Penjelasan lebih rinci dapat dilihat pada Peraturan Menteri Pertanian Nomor 15 Tahun 2021
+Wajib memenuhi standar NKV Level I untuk unit usaha yang produknya akan diekspor.
+Wajib memenuhi standar NKV minimal Level II untuk unit usaha yang produknya akan dilalulintaskan antar provinsi.",,,,,"KEGIATAN RUMAH POTONG DAN PENGEPAKAN DAGING UNGGAS",
+"3","C","industri","PENGOLAHAN DAN PENGAWETAN PRODUK DAGING DAN DAGING UNGGAS","usaha pengolahan dan pengawetan produk daging
+dan daging unggas dengan cara pengalengan, pengasapan, penggaraman,
+pembekuan, pemanisan, pengiradiasian (dengan iradiator) dan sebagainya.
+Kegiatannya mencakup produksi daging beku dalam bentuk carcase,
+produksi daging beku yang telah dipotong, produksi daging beku dalam
+porsi tersendiri, produksi daging yang dikeringkan, daging yang diasinkan
+atau daging yang diasapkan, produksi produk-produk daging, seperti sosis,
+salami, puding, ""andovillettes"", saveloy, bologna, patc, rillet, dan daging
+ham. ","10130","Menengah Rendah","Sertifikat Standar",,"Berlaku selama pelaku usaha menjalankan kegiatan usaha","Bupati/Walikota, Gubernur, Menteri/Kepala Badan","1. Memenuhi SNI, Spesifikasi Teknis, dan/atau Pedoman Tata Cara yang diberlakukan secara wajib (bagi produk yang telah diberlakukan SNI, Spesifikasi Teknis, dan/atau Pedoman Tata Cara secara wajib).",,,,,"INDUSTRI PENGOLAHAN DAN PENGAWETAN PRODUK DAGING DAN DAGING UNGGAS",
+"4","C","industri","PENGGARAMAN/PENGERINGAN IKAN","usaha pengolahan dan pengawetan ikan (bersirip/pisces) melalui proses penggaraman/pengeringan, seperti ikan tembang asin, ikan teri asin, dan ikan kering tawar","10211","Menengah Rendah","Sertifikat Standar",,"Berlaku selama pelaku usaha menjalankan kegiatan usaha","Bupati/Walikota, Gubernur, Menteri/Kepala Badan","1. Dalam hal usaha memanfaatkan insentif dan penanaman modal, laporan realisasi modal dan tenaga kerja setiap 3 (tiga) bulan sekali.
+2. Laporan kegiatan usaha setiap 6 (enam) bulan sekali, paling sedikit meliputi: a) jenis dan kapasitas sarana dan prasarana, teknologi yang digunakan; b) omzet; c) tenaga kerja; d) asal bahan baku; e) jenis dan volume Ikan; dan f) jenis dan volume produk yang dihasilkan.
+3. Memiliki Sertifikat Penerapan PMMT/HACCP sepanjang dipersyaratkan di negara tujuan ekspor dipenuhi pada saat akan melakukan ekspor;
+4. Memiliki SKP paling lama 3 (tiga) bulan setelah perizinan berusaha terbit;",,,,,"INDUSTRI PENGGARAMAN/PENGERINGAN IKAN",
+"5","C","Industri","PENGASAPAN/PEMANGGANGAN IKAN","Usaha pengolahan dan pengawetan ikan (bersirip/pisces) melalui proses pengasapan/ pemanggangan seperti ikan bandeng asap, ikan julung-julung/roa asap, ikan fufu/asar asap, ikan lele asap, dan ikan patin asap","10212","Menengah Rendah","Sertifikat Standar","1. Laporan kegiatan usaha setiap 6 (enam) bulan sekali, paling sedikit meliputi: a) jenis dan kapasitas sarana dan prasarana, teknologi yang digunakan; b) omzet; c) tenaga kerja; d) asal bahan baku; e) jenis dan volume Ikan; dan f) jenis dan volume produk yang dihasilkan.
+2. Memiliki Sertifikat Penerapan PMMT/HACCP sepanjang dipersyaratkan di negara tujuan ekspor dipenuhi pada saat akan melakukan ekspor;
+3. Memiliki SKP paling lama 3 (tiga) bulan setelah perizinan berusaha terbit;","Berlaku selama pelaku usaha menjalankan kegiatan usaha","Bupati/Walikota, Gubernur, Menteri/Kepala Badan","1. Memenuhi SNI Wajib (bagi produk yang telah diberlakukan SNI Wajib).
+2. Memiliki Akun Sistem Informasi Industri Nasional;
+Memiliki Sertifikat Kelayakan Pengolahan;
+3. Memiliki Sertifikat Penerapan Program Manajemen Mutu Terpadu/Hazard Analysis Critical Control Point sepanjang dipersyaratkan di negara tujuan ekspor; dan
+5. Menyampaikan data industri yang akurat, lengkap, dan tepat waktu secara berkala yang disampaikan melalui Sistem Informasi Industri Nasional;",,,,,"INDUSTRI PENGASAPAN/PEMANGGANGAN IKAN",
+"6","C","Industri","Pembekuan IKan","Usaha pengawetan ikan (bersirip/pisces) melalui proses pembekuan, seperti ikan bandeng beku, ikan tuna/cakalang beku dan kakap beku. Termasuk juga ikan utuh maupun dipotong (fillet, loin, saku, steak, chunk, brown meat) yang dibekukan. Kegiatan ini tidak termasuk usaha pendinginan ikan dengan es yang dimaksud untuk mempertahankan kesegaran ikan tersebut","10213","Menengah Rendah","Sertifikat Standar","1. Dalam hal usaha memanfaatkan insentif dan penanaman modal, laporan realisasi modal dan tenaga kerja setiap 3 (tiga) bulan sekali.
+2. Durasi pemenuhan rencana usaha: a) paling lama 3 (tiga) hari kerja untuk perizinan berusaha yang diterbitkan oleh Menteri; dan b) paling lama 5 (lima) hari kerja untuk perizinan berusaha yang diterbitkan oleh Gubernur
+3. Laporan kegiatan usaha setiap 6 (enam) bulan sekali, paling sedikit meliputi: a) jenis dan kapasitas sarana dan prasarana, teknologi yang digunakan; b) omzet; c) tenaga kerja; d) asal bahan baku; e) jenis dan volume Ikan; dan f) jenis dan volume produk yang dihasilkan.
+4. Memiliki rencana usaha yang paling sedikit memuat: a) jenis usaha; b) sumber dan nilai investasi; c) jenis dan asal bahan baku; d) sarana produksi yang digunakan; e) tata letak dan gambaran proses produksi; dan f) wilayah pemasaran.
+5. Memiliki Sertifikat Penerapan PMMT/HACCP sepanjang dipersyaratkan di negara tujuan ekspor dipenuhi pada saat akan melakukan ekspor;
+6. Memiliki SKP paling lama 2 (dua) tahun setelah perizinan berusaha terbit;
+7. Penjelasan detail dari masing-masing persyaratan dapat dilihat pada Peraturan Menteri Perindustrian No 9 Tahun 2021","Berlaku selama pelaku usaha menjalankan kegiatan usaha","Bupati/Walikota, Gubernur, Menteri/Kepala Badan","1. Laporan Kegiatan Usaha.
+2. Memenuhi SNI, Spesifikasi Teknis, dan/atau Pedoman Tata Cara yang diberlakukan secara wajib (bagi produk yang telah diberlakukan SNI, Spesifikasi Teknis, dan/atau Pedoman Tata Cara secara wajib.
+3. Memenuhi Standar Industri Pembekuan Ikan;
+4. Memiliki Akun Sistem Informasi Industri Nasional;
+5. Memiliki Sertifikat Kelayakan Pengolahan;
+6. Memiliki Sertifikat Penerapan Program Manajemen Mutu Terpadu/Hazard Analysis and Critical Control Point sepanjang dipersyaratkan di negara tujuan ekspor; dan
+7. Menyampaikan data industri yang akurat, lengkap, dan tepat waktu secara berkala yang disampaikan melalui Sistem Informasi Industri Nasional;",,,,,"INDUSTRI PEMBEKUAN IKAN",
+"7","C","Industri","Makanan Bayi","usaha pembuatan makanan bayi, seperti formula bayi, susu lanjutan dan makanan lanjutan lainnya, makanan bayi dan makanan yang mengandung bahan yang dihomogenisasi. Termasuk pembuatan pangan diet dan keperluan medis khusus bayi dan anak, seperti formula pertumbuhan, makanan pendamping ASI, dan makanan selingan untuk anak.","10791","Tinggi","Izin","1. Berlokasi di Kawasan Peruntukan Industri apabila berpotensi menimbulkan pencemaran lingkungan yang berdampak luas;
+2. Telah selesai melaksanakan persiapan dan kegiatan pembangunan, pengadaan, pemasangan/instalasi peralatan, dan kesiapan lain yang diperlukan.","Berlaku selama pelaku usaha menjalankan kegiatan usaha","Bupati/Walikota, Gubernur, Menteri/Kepala Badan","1. Memenuhi SNI, Spesifikasi Teknis, dan/atau Pedoman Tata Cara yang diberlakukan secara wajib (bagi produk yang telah diberlakukan SNI, Spesifikasi Teknis, dan/atau Pedoman Tata Cara secara wajib).
+2. Memiliki Akun Sistem Informasi Industri Nasional;
+3. Mengolah dan memanfaatkan sumber daya alam secara efisien, ramah lingkungan, dan berkelanjutan;
+4. Menjamin keamanan dan keselamatan alat, proses, hasil produksi, penyimpanan, serta pengangkutan;
+5. Menyampaikan data industri yang akurat, lengkap, dan tepat waktu secara berkala yang disampaikan melalui Sistem Informasi Industri Nasional;",,,,,"INDUSTRI MAKANAN BAYI",
+"28","G","Perdagangan","Barang Pecah belah dan Perlengkapan Dapur","( piring, pisau, mangkok, cangkir, teko, sendok, garpu, rantang, stoples, botol susu bayi, panci, baki, termos, kompor gas dan kompor minyak tanah. Baik yang terbuat dari kaca atau dari logam atau bahan lainnya)","47596","Rendah","NIB","Tidak ada","Berlaku selama Pelaku usaha menjalankan Kegiatan Usaha","Bupati/Walikota, Gubernur","1. Memiliki atau menguasai tempat usaha dengan alamat yang benar, tetap, dan jelas.
+2. Menerapkan standar K3L
+3. Menyampaikan laporan kegiatan usaha kepada Pemerintah Pusat",,,,,"PERDAGANGAN ECERAN BARANG PECAH BELAH DAN PERLENGKAPAN DAPUR BUKAN DARI PLASTIK, BATU, TANAH LIAT, KAYU, BAMBU ATAU ROTAN",
+"29","G","Perdagangan","Alat Tulis Kantor dan Gambar","Kertas, Balpoint, paper clip, dll ","47611","Rendah","NIB","Tidak ada","Berlaku selama Pelaku usaha menjalankan Kegiatan Usaha","Bupati/Walikota, Gubernur","1. Memiliki atau menguasai tempat usaha dengan alamat yang benar, tetap, dan jelas.
+2. Menerapkan standar K3L
+3. Menyampaikan laporan kegiatan usaha kepada Pemerintah Pusat",,,,,"PERDAGANGAN ECERAN ALAT TULIS MENULIS DAN GAMBAR",
+"30","G","Perdagangan","Buku dan Hasil Pencetakan","Buku, Majalah, Koran,Atlas, Kertas Bergambar, dll ","47612","Rendah","NIB","Tidak ada","Berlaku selama Pelaku usaha menjalankan Kegiatan Usaha","Bupati/Walikota, Gubernur","1. Memiliki atau menguasai tempat usaha dengan alamat yang benar, tetap, dan jelas.
+2. Menerapkan standar K3L
+3. Menyampaikan laporan kegiatan usaha kepada Pemerintah Pusat",,,,,"PERDAGANGAN ECERAN HASIL PENCETAKAN DAN PENERBITAN",
+"31","G","Perdagangan","Video & Musik"," (rekaman musik dan video, seperti audio tape, CD dan kaset dan video tape dan DVD)","47620","Rendah","NIB","Tidak ada","Berlaku selama Pelaku usaha menjalankan Kegiatan Usaha","Bupati/Walikota, Gubernur","1. Memiliki atau menguasai tempat usaha dengan alamat yang benar, tetap, dan jelas.
+2. Menerapkan standar K3L
+3. Menyampaikan laporan kegiatan usaha kepada Pemerintah Pusat",,,,,"PERDAGANGAN ECERAN KHUSUS REKAMAN MUSIK DAN VIDEO DI TOKO",
+"8","C","Industri","Kue Basah","usaha pembuatan macam-macam makanan kue basah, yaitu sejenis kue yang relatif tidak tahan lama, seperti wajik, lemper, kue lapis, lumpia, dan martabak (termasuk pembuatan tape dan lempok)","10792","Rendah","NIB","Penjelasan detail dari masing-masing persyaratan dapat dilihat pada Peraturan Menteri Perindustrian No 9 Tahun 2021","Berlaku selama Pelaku usaha menjalankan Kegiatan Usaha","Bupati/Walikota, Gubernur, Menteri/Kepala Badan","1. Memenuhi SNI, Spesifikasi Teknis, dan/atau Pedoman Tata Cara yang diberlakukan secara wajib (bagi produk yang telah diberlakukan SNI, Spesifikasi Teknis, dan/atau Pedoman Tata Cara secara wajib).
+2. Memiliki Akun Sistem Informasi Industri Nasional;
+3. Menyampaikan data industri yang akurat, lengkap, dan tepat waktu secara berkala yang disampaikan melalui Sistem Informasi Industri Nasional",,,,,"INDUSTRI KUE BASAH",
+"9","C","Industri","Kecap, Tahu ,tempe, Peyek Kacang, Kacang Sukro, mayonaise dan Sejenisnya","Usaha pembuatan makanan dari kedele/kacang-kacangan lainnya bukan kecap dan tempe, seperti keripik/peyek dari kacang-kacangan, daging sintetis, kacang kapri, kacang asin, kacang telur, kacang sukro, kacang bogor, kacang atom, kacang mete dan enting-enting. Termasuk produk protein kedelai dan texturized vegetable protein.","10793","Rendah","NIB","Tidak ada","Berlaku selama Pelaku usaha menjalankan Kegiatan Usaha","Bupati/Walikota, Gubernur, Menteri/Kepala Badan","1. Memenuhi SNI, Spesifikasi Teknis, dan/atau Pedoman Tata Cara yang diberlakukan secara wajib (bagi produk yang telah diberlakukan SNI, Spesifikasi Teknis, dan/atau Pedoman Tata Cara secara wajib).
+2. Memiliki Akun Sistem Informasi Industri Nasional;
+3. Menyampaikan data industri yang akurat, lengkap, dan tepat waktu secara berkala yang disampaikan melalui Sistem Informasi Industri Nasional;",,,,,"INDUSTRI MAKANAN DARI KEDELE DAN KACANG-KACANGAN LAINNYA BUKAN KECAP, TEMPE DAN TAHU",
+"10","C","Industri","Kerupuk, Keripik, Peyek dan Sejenisnya","usaha industri berbagai macam kerupuk, keripik, peyek dan sejenisnya, seperti kerupuk udang, kerupuk ikan dan kerupuk pati (kerupuk terung). Dan usaha pembuatan berbagai macam makanan sejenis kerupuk, seperti macam-macam emping, kecimpring, karak, gendar, opak, keripik paru, keripik bekicot dan keripik kulit, peyek teri, peyek udang.","10794","Rendah","NIB","Penjelasan detail dari masing-masing persyaratan dapat dilihat pada Peraturan Menteri Perindustrian No 9 Tahun 2021","Berlaku selama Pelaku usaha menjalankan Kegiatan Usaha","Bupati/Walikota, Gubernur, Menteri/Kepala Badan","1. Memenuhi SNI, Spesifikasi Teknis, dan/atau Pedoman Tata Cara yang diberlakukan secara wajib (bagi produk yang telah diberlakukan SNI, Spesifikasi Teknis, dan/atau Pedoman Tata Cara secara wajib).
+2. Memiliki Akun Sistem Informasi Industri Nasional;
+3. Menyampaikan data industri yang akurat, lengkap, dan tepat waktu secara berkala yang disampaikan melalui Sistem Informasi Industri Nasional;",,,,,"INDUSTRI KERUPUK, KERIPIK, PEYEK DAN SEJENISNYA",
+"11","C","Industri","Dodol","pembuatan dodol yang terbuat diperoleh dari bahan utama tepung beras atau tepung beras ketan, santan kelapa dan gula, dengan atau tanpa bahan tambahan lain yang dimasak hingga mencapai tekstur yang diinginkan","10796","Rendah","NIB","Penjelasan detail dari masing-masing persyaratan dapat dilihat pada Peraturan Menteri Perindustrian No 9 Tahun 2021","Berlaku selama Pelaku usaha menjalankan Kegiatan Usaha","Bupati/Walikota, Gubernur, Menteri/Kepala Badan","1. Memenuhi SNI, Spesifikasi Teknis, dan/atau Pedoman Tata Cara yang diberlakukan secara wajib (bagi produk yang telah diberlakukan SNI, Spesifikasi Teknis, dan/atau Pedoman Tata Cara secara wajib).
+2. Memiliki Akun Sistem Informasi Industri Nasional;
+3. Menyampaikan data industri yang akurat, lengkap, dan tepat waktu secara berkala yang disampaikan melalui Sistem Informasi Industri Nasional;",,,,,"INDUSTRI DODOL",
+"12","C","Industri","Produk Makanan Lainnya","usaha pembuatan produk makanan lainnya yang tidak diklasifikasikan di tempat lain, seperti telur asin, soup dan kaldu, makanan yang tidak tahan lama, seperti sandwich, pizza mentah, selongsong sosis dari kolagen, selulosa, usus hewan, dan lainnya. Termasuk industri ragi, susu dan keju pengganti dari selain susu dan produk telur dan albumin telur, pangan diet khusus dewasa dan pangan keperluan medis khusus dewasa, seperti minuman untuk ibu hamil dan menyusui, makanan untuk penderita penyakit tertentu, pangan protein produk seperti Hydrolised Vegetable Protein (HVP).","10799","Rendah","NIB","Penjelasan detail dari masing-masing persyaratan dapat dilihat pada Peraturan Menteri Perindustrian No 9 Tahun 2021","Berlaku selama Pelaku usaha menjalankan Kegiatan Usaha","Bupati/Walikota, Gubernur, Menteri/Kepala Badan","1. Memenuhi SNI, Spesifikasi Teknis, dan/atau Pedoman Tata Cara yang diberlakukan secara wajib (bagi produk yang telah diberlakukan SNI, Spesifikasi Teknis, dan/atau Pedoman Tata Cara secara wajib).
+2. Memiliki Akun Sistem Informasi Industri Nasional;
+3. Menyampaikan data industri yang akurat, lengkap, dan tepat waktu secara berkala yang disampaikan melalui Sistem Informasi Industri Nasional;",,,,,"INDUSTRI PRODUK MAKANAN LAINNYA",
+"13","C","Industri","Air Minum Isi Ulang"," industri air minum yang dapat langsung dikonsumsi berupa depot air isi ulang baik yang dioperasikan manual oleh manusia maupun mesin pengisi otomatis (automatic tap water machine) dengan menggunakan wadah dan tutup tanpa merk yang dapat disediakan oleh depot dan/atau dibawa sendiri oleh konsumen.","11052","Menengah Tinggi","Sertifikat Standar","1. Berlokasi di Kawasan Peruntukan Industri apabila berpotensi menimbulkan pencemaran lingkungan yang berdampak luas.
+2. Penjelasan detail dari masing-masing persyaratan dapat dilihat pada Peraturan Menteri Perindustrian No 9 Tahun 2021","Berlaku selama Pelaku usaha menjalankan Kegiatan Usaha","Bupati/Walikota, Gubernur, Menteri/Kepala Badan","1. Memenuhi SNI, Spesifikasi Teknis, dan/atau Pedoman Tata Cara yang diberlakukan secara wajib (bagi produk yang telah diberlakukan SNI, Spesifikasi Teknis, dan/atau Pedoman Tata Cara secara wajib)
+2.Memenuhi Standar Industri Air Minum Isi Ulang;
+3. Memiliki Akun Sistem Informasi Industri Nasional;
+4. Mengolah dan memanfaatkan sumber daya alam secara efisien, ramah lingkungan, dan berkelanjutan;
+5. Menyampaikan data industri yang akurat, lengkap, dan tepat waktu secara berkala yang disampaikan melalui Sistem Informasi Industri Nasional;",,,,,"INDUSTRI AIR MINUM ISI ULANG",
+"14","C","Industri","Konveksi Pakaian dari Tekstil","usaha pembuatan perlengkapan pakaian jadi (konveksi) tekstil dan dari kain dengan cara memotong dan menjahit sehingga siap dipakai, seperti topi, peci, dasi, sarung tangan, mukena, selendang, kerudung, ikat pinggang, syal, bando, dasi tuksedo, jaring rambut, dan lain-lain, baik dari kain tenun maupun kain rajut yang dijahit","14131","Menengah Tinggi","Sertifikat Standar","1. Berlokasi di Kawasan Peruntukan Industri apabila berpotensi menimbulkan pencemaran lingkungan yang berdampak luas.
+2. Penjelasan detail dari masing-masing persyaratan dapat dilihat pada Peraturan Menteri Perindustrian No 9 Tahun 2021","Berlaku selama Pelaku usaha menjalankan Kegiatan Usaha","Bupati/Walikota, Gubernur, Menteri/Kepala Badan","1. Memenuhi SNI, Spesifikasi Teknis, dan/atau Pedoman Tata Cara yang diberlakukan secara wajib (bagi produk yang telah diberlakukan SNI, Spesifikasi Teknis, dan/atau Pedoman Tata Cara secara wajib).
+2. Memenuhi Standar Industri Perlengkapan Pakaian Dari Tekstil;
+3. Memiliki Akun Sistem Informasi Industri Nasional;
+4. Mengolah dan memanfaatkan sumber daya alam secara efisien, ramah lingkungan, dan berkelanjutan;
+5. Menyampaikan data industri yang akurat, lengkap, dan tepat waktu secara berkala yang disampaikan melalui Sistem Informasi Industri Nasional;",,,,,"INDUSTRI PERLENGKAPAN PAKAIAN DARI TEKSTIL",
+"15","C","Industri","Konveksi Pakaian dari Kulit","usaha pembuatan perlengkapan pakaian jadi dari kulit atau kulit imitasi, dengan cara memotong dan menjahit sehingga siap pakai, seperti topi, sarung tangan, ikat pinggang, bando, jaring rambut, dan lain-lain. Termasuk industri penutup kepala dari kulit berbulu dan bagian-bagian dari produk yang disebutkan sebelumnya","14132","Menengah Tinggi","Sertifikat Standar","1. Berlokasi di Kawasan Peruntukan Industri apabila berpotensi menimbulkan pencemaran lingkungan yang berdampak luas.
+2. Penjelasan detail dari masing-masing persyaratan dapat dilihat pada Peraturan Menteri Perindustrian No 9 Tahun 2021","Berlaku selama Pelaku usaha menjalankan Kegiatan Usaha","Bupati/Walikota, Gubernur, Menteri/Kepala Badan","1. Memenuhi SNI, Spesifikasi Teknis, dan/atau Pedoman Tata Cara yang diberlakukan secara wajib (bagi produk yang telah diberlakukan SNI, Spesifikasi Teknis, dan/atau Pedoman Tata Cara secara wajib).
+2. Memenuhi Standar Industri Perlengkapan Pakaian Dari Tekstil;
+3. Memiliki Akun Sistem Informasi Industri Nasional;
+4. Mengolah dan memanfaatkan sumber daya alam secara efisien, ramah lingkungan, dan berkelanjutan;
+5. Menyampaikan data industri yang akurat, lengkap, dan tepat waktu secara berkala yang disampaikan melalui Sistem Informasi Industri Nasional;",,,,,"INDUSTRI PERLENGKAPAN PAKAIAN DARI KULIT",
+"16","G","Perdagangan","Warung / Toko Bahan Kebutuhan Pokok"," warung atau toko bahan kebutuhan pokok , makanan, minuman dan tembakau, disamping itu juga dapat menjual beberapa barang bukan makanan seperti pakaian, perabot rumah tangga, dan mainan anak. ","47112","Rendah","NIB","Tidak ada","Berlaku selama Pelaku usaha menjalankan Kegiatan Usaha","Bupati/Walikota, Gubernur","1. Memiliki atau menguasai tempat usaha dengan alamat yang benar, tetap, dan jelas.
+2. Menerapkan standar K3L
+3. Menyampaikan laporan kegiatan usaha kepada Pemerintah Pusat",,,,,"PERDAGANGAN ECERAN BERBAGAI MACAM BARANG YANG UTAMANYA MAKANAN, MINUMAN ATAU TEMBAKAU BUKAN DI MINIMARKET/SUPERMARKET/HYPERMARKET (TRADISIONAL)",
+"17","G","Perdagangan","Reparasi Kendaraan Bermotor","usaha pemeliharaan dan reparasi sepeda motor, termasuk pencucian sepeda motor dan usaha perawatan lainnya","45407","Menengah Rendah","Sertifikat Standar","Penjelasan detail dari masing-masing persyaratan dapat dilihat pada Peraturan Menteri Perindustrian No 9 Tahun 2021","Berlaku selama Pelaku usaha menjalankan Kegiatan Usaha","Bupati/Walikota, Gubernur, Menteri/Kepala Badan","1. Memenuhi SNI, Spesifikasi Teknis, dan/atau Pedoman Tata Cara yang diberlakukan secara wajib (bagi produk yang telah diberlakukan SNI, Spesifikasi Teknis, dan/atau Pedoman Tata Cara secara wajib);
+2. Memenuhi Standar Reparasi Dan Perawatan Sepeda Motor;
+3. Memiliki Akun Sistem Informasi Industri Nasional;
+4. Menyampaikan data industri yang akurat, lengkap, dan tepat waktu secara berkala yang disampaikan melalui Sistem Informasi Industri Nasional;",,,,,"REPARASI DAN PERAWATAN SEPEDA MOTOR",
+"18","G","Perdagangan","Warung / Toko Bahan Kebutuhan Pokok"," warung atau toko bahan kebutuhan pokok , makanan, minuman dan tembakau, disamping itu juga dapat menjual beberapa barang bukan makanan seperti pakaian, perabot rumah tangga, dan mainan anak. ","47112","Rendah","NIB","Tidak ada","Berlaku selama Pelaku usaha menjalankan Kegiatan Usaha","Bupati/Walikota, Gubernur","1. Memiliki atau menguasai tempat usaha dengan alamat yang benar, tetap, dan jelas.
+2. Menerapkan standar K3L
+3. Menyampaikan laporan kegiatan usaha kepada Pemerintah Pusat",,,,,"PERDAGANGAN ECERAN BERBAGAI MACAM BARANG YANG UTAMANYA MAKANAN, MINUMAN ATAU TEMBAKAU BUKAN DI MINIMARKET/SUPERMARKET/HYPERMARKET (TRADISIONAL)",
+"19","G","Perdagangan","Toko barang Kelontong","Pada umumnya barang-barang yang diperdagangkan antara lain pakaian, perabot rumah tangga, perhiasan, mainan anak-anak dan kosmetik, yang terintegrasi di bawah satu pengelolaan","47192","Rendah","NIB","Tidak ada","Berlaku selama Pelaku usaha menjalankan Kegiatan Usaha","Bupati/Walikota, Gubernur","1. Memiliki atau menguasai tempat usaha dengan alamat yang benar, tetap, dan jelas.
+2. Menerapkan standar K3L
+3. Menyampaikan laporan kegiatan usaha kepada Pemerintah Pusat",,,,,"PERDAGANGAN ECERAN BERBAGAI MACAM BARANG YANG UTAMANYA BUKAN MAKANAN, MINUMAN ATAU TEMBAKAU (BARANG-BARANG KELONTONG) BUKAN DI TOSERBA (DEPARTMENT STORE)",
+"20","G","Perdagangan","Agen LPG Eceran  &Pertamini","Perdagangan eceran bahan bakar minyak, bahan bakar gas, LPG, atau jenis bahan bakar lain selain di sarana pengisian bahan bakar untuk transportasi darat, laut, dan udara (seperti agen BBM, agen LPG, Pertamini, dsb)","47302","Tinggi","Izin","Sesuai Peraturan Menteri ESDM mengenai penyelenggaraan izin niaga umum migas","20 tahun","Menteri/Kepala Badan","Tidak ada",,,,,"PERDAGANGAN ECERAN BAHAN BAKAR MINYAK, BAHAN BAKAR GAS (BBG), DAN LIQUEFIED PETROLEUM GAS (LPG) SELAIN DI SARANA PENGISIAN BAHAN BAKAR TRANSPORTASI DARAT, LAUT, DAN UDARA",
+"21","G","Perdagangan","Komputer dan Perlengkapannya","macam-macam komputer, peralatan dan perlengkapannya.","47411","Rendah","NIB","Tidak ada","Berlaku selama Pelaku usaha menjalankan Kegiatan Usaha","Bupati/Walikota, Gubernur","1. Memiliki atau menguasai tempat usaha dengan alamat yang benar, tetap, dan jelas.
+2. Menerapkan standar K3L
+3. Menyampaikan laporan kegiatan usaha kepada Pemerintah Pusat",,,,,"PERDAGANGAN ECERAN KOMPUTER DAN PERLENGKAPANNYA",
+"22","G","Perdagangan","Video Game dan Perlengkapannya"," peralatan video game","47412","Rendah","NIB","Tidak ada","Berlaku selama Pelaku usaha menjalankan Kegiatan Usaha","Bupati/Walikota, Gubernur","1. Memiliki atau menguasai tempat usaha dengan alamat yang benar, tetap, dan jelas.
+2. Menerapkan standar K3L
+3. Menyampaikan laporan kegiatan usaha kepada Pemerintah Pusat",,,,,"PERDAGANGAN ECERAN PERALATAN VIDEO GAME DAN SEJENISNYA",
+"23","G","Perdagangan","Software dan Antivirus","piranti lunak (software), seperti bermacam piranti lunak, termasuk piranti lunak untuk video game","47413","Rendah","NIB","Tidak ada","Berlaku selama Pelaku usaha menjalankan Kegiatan Usaha","Bupati/Walikota, Gubernur","1. Memiliki atau menguasai tempat usaha dengan alamat yang benar, tetap, dan jelas.
+2. Menerapkan standar K3L
+3. Menyampaikan laporan kegiatan usaha kepada Pemerintah Pusat",,,,,"PERDAGANGAN ECERAN PIRANTI LUNAK (SOFTWARE)",
+"24","G","Perdagangan","Handphone , Tablet dan Aksesoriesnya","handphone, pesawat telepon dan perlengkapannya lainnya.","47414","Rendah","NIB","Tidak ada","Berlaku selama Pelaku usaha menjalankan Kegiatan Usaha","Bupati/Walikota, Gubernur","1. Memiliki atau menguasai tempat usaha dengan alamat yang benar, tetap, dan jelas.
+2. Menerapkan standar K3L
+3. Menyampaikan laporan kegiatan usaha kepada Pemerintah Pusat",,,,,"PERDAGANGAN ECERAN ALAT TELEKOMUNIKASI",
+"25","G","Perdagangan","Mesin Hitung &Mesin Kasir","mesin kantor selain komputer, seperti bermacam mesin tik, mesin hitung, cash register dan sejenisnya.","47415","Rendah","NIB","Tidak ada","Berlaku selama Pelaku usaha menjalankan Kegiatan Usaha","Bupati/Walikota, Gubernur","1. Memiliki atau menguasai tempat usaha dengan alamat yang benar, tetap, dan jelas.
+2. Menerapkan standar K3L
+3. Menyampaikan laporan kegiatan usaha kepada Pemerintah Pusat",,,,,"PERDAGANGAN ECERAN MESIN KANTOR",
+"26","G","Perdagangan","Peralatan Listrik Rumah Tangga, Peralatan Penerangan dan Perlengkapannya","(mesin cuci, lemari es, kipas angin, alat pengisap debu, alat penggosok lantai, mixer, seterika listrik, blender, lampu pijar, lampu neon, starter, ballast, reflektor, kabel, sakelar, stop kontak, fiting dan sekering)","47592","Rendah","NIB","Tidak ada","Berlaku selama Pelaku usaha menjalankan Kegiatan Usaha","Bupati/Walikota, Gubernur","1. Memiliki atau menguasai tempat usaha dengan alamat yang benar, tetap, dan jelas.
+2. Menerapkan standar K3L
+3. Menyampaikan laporan kegiatan usaha kepada Pemerintah Pusat",,,,,"PERDAGANGAN ECERAN PERALATAN LISTRIK RUMAH TANGGA DAN PERALATAN PENERANGAN DAN PERLENGKAPANNYA",
+"27","G","Perdagangan","Perlengkapan Dapur terbuat dari kayu, bambu atau rotan","( rak bambu, alu, lesung, parutan kelapa, talenan, papan gilesan, centong, bakul, tampah, kukusan, kipas, tudung saji, tusukan sate dan gilingan daging.)","47595","Rendah","NIB","Tidak ada","Berlaku selama Pelaku usaha menjalankan Kegiatan Usaha","Bupati/Walikota, Gubernur","1. Memiliki atau menguasai tempat usaha dengan alamat yang benar, tetap, dan jelas.
+2. Menerapkan standar K3L
+3. Menyampaikan laporan kegiatan usaha kepada Pemerintah Pusat",,,,,"PERDAGANGAN ECERAN BARANG PECAH BELAH DAN PERLENGKAPAN DAPUR DARI KAYU, BAMBU ATAU ROTAN",
+"78","A","PERTANIAN, KEHUTANAN DAN PERIKANAN","URBAN FARMING BUAH","usaha pertanian hortikultura dan sayuran daun mulai dari kegiatan pengolahan lahan, penanaman, pemeliharaan, dan pemanenan, dan pasca panen jika menjadi satu kesatuan kegiatan tanaman tanaman sayuran, buah dan aneka umbi lainnya yang dipanen lebih dari sekali. Termasuk kegiatan pembibitan dan pembenihan tanaman sayuran lainnya.","01139",,,"Budidaya:
+1. Perizinan prasarana sesuai lokasi temat usaha
+2. Memiliki AMDAL/UKL/UPL sesuai peraturan perundang-undangan
+
+Perbenihan:
+1. Keterangan kompetensi sebagai produsen atau pengedar benih dari Institusi Pengawasan dan Sertifikasi Benih
+2. Keterangan memiliki atau menguasai sarana produksi benih atau perdaran benih
+3. Memiliki sumber daya manusia yang mempunyai pengetahuan dan keterampilan di bidang perbenihan
+4. Keterangan menguasai tempat usaha produksi",,"- Pendaftaran varietas tanaman hortikultura: Menteri/Kepala Badan","Budidaya Hortikulura:
+1. Telah melakukan budidaya yang baik melalui penerapan GAP
+2. Memiliki Standar Operasional Procedure (SOP)/ standar budidaya lain (spesifik komoditas dan lokasi)
+3. Menyampaikan laporan kegiatan usaha secara periodik
+
+Perbenihan Hortikultura:
+1. Menerapkan peraturan perbenihan
+2. Melaporkan kegiatan usaha secara periodik
+3. Kemitraan dengan pelaku usaha mikro kecil
+4. Melaksanakan corporate social responsibility (CSR)",,,,,"PERTANIAN SAYURAN, BUAH DAN ANEKA UMBI LAINNYA",
+"79","A","PERTANIAN, KEHUTANAN DAN PERIKANAN","TANAMAN HIAS","budidaya tanaman hias daun dan tanaman hias bunga hidup, seperti bonsai, suplir, kuping gajah, heliconia (pisang-pisangan), dracaena, phylodendrom, monstera, cordyline, anthurium daun, pakis, aglonema, difenbacia, sansifera (lidah mertua), caladium (keladi), palem dan tanaman hias bunga, seperti anggrek, mawar, adenium (kaboja jepang, anthurium bunga, euphorbia, ixora (soka) dan tanaman bunga lainnya","01301",,,"Budidaya:
+1. Membuat rencana usaha
+2. Pernyataan memiliki/menguasai lahan/kebun untuk usha budidaya yang sesuai dengan RUTW
+3. Pernyataan kesediaan tenaga kerja yang terampil untuk usaha budi daya
+4. Pernyataan kesediaan sarana prasarana yang memadai untuk usaha budi daya (dilengkapi dokumen perizinan sarana prasarana jika diperlukan); dan
+5. Pernyataan menerapkan GAP terutama menjaga konservasi lahan dan air serta tata kelola limbah
+
+Perbenihan:
+1. Keterangan kompetensi sebagai produsen atau pengedar benih dari institusi Pengawasan dan Sertifikasi Benih
+2. Keterangan memiliki atau menguasai sarana produksi benih atau perdaran benih
+3. Memiliki sumber daya manusia yang mempunyai pengetahuan dan keterampilan di bidang perbenihan
+4. Keterangan menguasai tempat usaha produksi",,,"Budidaya:
+1. Melaporkan kegiatan usahanya secara periodik
+2. Kebun/lahan usaha teregristasi dalam penerapan GAP dan/atau sudah memiliki sertifikat GAP
+3. Membuat prosedur kerja dalam memenuhi standar K3L
+4. Melakukan transfer teknologi dan
+5. Melakukan kemitraan dengan Usaha Mikro, Kecil dan Menengah
+
+Perbenihan:
+1. Menerapkan peraturan perbenihan; dan
+2. Melaporkan kegiatan usaha secara periodik
+3. Kemitraan dengan pelaku usaha mikro-kecil dan
+4. Melaksanakan CSR",,,,,"PERTANIAN TANAMAN HIAS",
+"80","A","PERTANIAN, KEHUTANAN DAN PERIKANAN","PEMBIBITAN TANAMAN","produksi semua bibit tanaman secara vegetative termasuk batang stek, potongan dan pembibitan atau membuat batang okulasi. termasuk kegiatan penanaman tumbuhan untuk ditanam kembali, penanaman tumbuhan hidup untuk umbi-umbian, akar-akaran, pemotongan, stek dan cangkokan; spawn jamur dan kebun bibit tanaman, kecuali kebun bibit tanaman hutan.","01302",,,,,"- Pendaftaran varietas tanaman hortikultura: Menteri/Kepala Badan",,,,,,"PERTANIAN PENGEMBANGBIAKAN TANAMAN",
+"81","A","PERTANIAN, KEHUTANAN DAN PERIKANAN","PEMBIBITAN DAN BUDIDAYA KAMBING PERAH","pembibitan kambing perah, untuk menghasilkan ternak bibit kambing perah, semen dan embrio; dan kegiatan budidaya kambing perah berupa pengembangbiakan untuk menghasilkan anak atau calon indukan dan untuk menghasilkan susu. (sama dengan sapi perah)","01443",,,"Pembibitan:
+1. Memenuhi kesesuaian sistem manajemen usaha
+2. Prasyarat instalasi pengolahan limbah
+3. Keterangan mengenai jenis komoditas, galur dan lokasi usaha peternakan dan
+4. Rekomendasi bibit dan/atau benih yang akan dikembangkan dari komisi bibit ternak dalam hal galur yang akan digunakan merupakan galur baru
+
+Budidaya:
+1. Memenuhi kesesuaian sistem manajemen usaha
+2. Prasyarat iinstalasi pengolahan limbah
+3. Keterangan mengenai jenis komoditas, galur dan lokasi usaha peternakan; dan
+4. Rekomendasi bibit dan/atau benih yang akan dikembangkan dari komisi bibit ternak dalam hal galur yang akan digunakan merupakan galur baru",,"Bupati/Walikota, Gubernur, Menteri/Kepala Badan","Pembibitan:
+1. Menerapkan GBP/GFP/peraturan lainnya
+2. Menyampaikan laporan populasi dan produksi pertriwulan
+3. Menyampaikan laporan realisasi rencana kerja pembangunan unit usaha peternakan; dan
+4. Melakukan kemitraan usaha selama melakukan kegiatan usaha sesuai dengan peraturan perundang-undangan
+
+Budidaya:
+1. Menerapkan GBP/GFP/peraturan lainnya
+2. Menyampaikan laporan populasi dan produksi pertriwulan
+3. Menyampaikan laporan realisasi rencana kerja pembangunan unit usaha peternakan; dan
+4. Melakukan kemitraan usaha selama melakukan kegiatan usaha sesuai dengan peraturan perundang-undangan",,,,,"PEMBIBITAN DAN BUDIDAYA KAMBING PERAH",
+"82","A","PERTANIAN, KEHUTANAN DAN PERIKANAN","ANGGREK","usaha penangkaran, pembesaran, pembiakan dan penelitian untuk pelestarian jenis anggrek, seperti anggrek hitam, dan jenis anggrek lainnya yang dilindungi.","01726",,,,,,,,,,,"PENANGKARAN ANGGREK",
+"32","G","Perdagangan","Peralatan Olah Raga","peralatan olahraga, seperti berbagai macam bola, raket, jaring/net, stik, bat, peralatan panahan, peralatan pancing, peralatan anggar, peralatan terjun payung, sepatu roda/skate board, sarung tinju, halter, sepeda olahraga, perlengkapan catur, meja biliar, meja pingpong, perlengkapan golf, alat pengaman olahraga, matras, spring board, scoring board, dan ring tinju. Termasuk perdagangan eceran peralatan untuk kemah, perahu dan sepeda standard, sepeda balap dan sepeda mini.","47630","Rendah","NIB","Tidak ada","Berlaku selama Pelaku usaha menjalankan Kegiatan Usaha","Bupati/Walikota, Gubernur","1. Memiliki atau menguasai tempat usaha dengan alamat yang benar, tetap, dan jelas.
+2. Menerapkan standar K3L
+3. Menyampaikan laporan kegiatan usaha kepada Pemerintah Pusat",,,,,"PERDAGANGAN ECERAN KHUSUS PERALATAN OLAHRAGA DI TOKO",
+"33","G","Perdagangan","Permainan dan Alat mainan Anak","boneka, kelereng, bekel, congklak, scrable, karambol, mainan yang berupa alat musik, mobil-mobilan, mainan berupa senjata, mainan berupa alat memasak dan mainan berupa perabotan rumah tangga yang terbuat dari berbagai bahan.","47640","Rendah","NIB","Tidak ada","Berlaku selama Pelaku usaha menjalankan Kegiatan Usaha","Bupati/Walikota, Gubernur","1. Memiliki atau menguasai tempat usaha dengan alamat yang benar, tetap, dan jelas.
+2. Menerapkan standar K3L
+3. Menyampaikan laporan kegiatan usaha kepada Pemerintah Pusat",,,,,"PERDAGANGAN ECERAN KHUSUS ALAT PERMAINAN DAN MAINAN ANAKANAK DI TOKO",
+"34","G","Perdagangan","Perlengkapan Kendaraan Bermotor","perlengkapan pengendara kendaraan bermotor, seperti helm, jaket, jas hujan, sarung tangan, masker dan lain-lainnya.","47736","Rendah","NIB","Tidak ada","Berlaku selama Pelaku usaha menjalankan Kegiatan Usaha","Bupati/Walikota, Gubernur","1. Memiliki atau menguasai tempat usaha dengan alamat yang benar, tetap, dan jelas.
+2. Menerapkan standar K3L
+3. Menyampaikan laporan kegiatan usaha kepada Pemerintah Pusat",,,,,"PERDAGANGAN ECERAN PERLENGKAPAN PENGENDARA KENDARAAN BERMOTOR",
+"35","G","Perdagangan","Pembungkus dari Plastik","perdagangan eceran barang pembungkus dari plastik, seperti plastik kiloan, plastik sampah, kantong plastik dan barang pembungkus dari plastik lainnya.","47737","Rendah","NIB","Tidak ada","Berlaku selama Pelaku usaha menjalankan Kegiatan Usaha","Bupati/Walikota, Gubernur","1. Memiliki atau menguasai tempat usaha dengan alamat yang benar, tetap, dan jelas.
+2. Menerapkan standar K3L
+3. Menyampaikan laporan kegiatan usaha kepada Pemerintah Pusat",,,,,"PERDAGANGAN ECERAN PEMBUNGKUS DARI PLASTIK",
+"36","G","Perdagangan","Suvenir / Kerajinan atau Suvenir dari Kayu, Bambu, Rotan, Pandan, Rumput dan sejenisnya","barang kerajinan dari kayu, bambu, rotan, pandan, rumput dan sejenisnya, seperti patung, topeng, relief, ukiran nama, wayang, pigura, kap lampu, bingkai, talam/baki, tas, keranjang, tikar, topi/tudung, kerai, hiasan dinding dan keset.","47781","Rendah","NIB","Tidak ada","Berlaku selama Pelaku usaha menjalankan Kegiatan Usaha","Bupati/Walikota, Gubernur","1. Memiliki atau menguasai tempat usaha dengan alamat yang benar, tetap, dan jelas.
+2. Menerapkan standar K3L
+3. Menyampaikan laporan kegiatan usaha kepada Pemerintah Pusat",,,,,"PERDAGANGAN ECERAN BARANG KERAJINAN DARI KAYU, BAMBU, ROTAN, PANDAN, RUMPUT DAN SEJENISNYA",
+"37","G","Perdagangan","Suvenir dari Kulit, Tulang, Tanduk, Gading, Bulu dan Binatang yang diawetkan","kipas dari kulit penyu, karangan bunga dari kulit kerang, pipa rokok dari tulang, pajangan dari tanduk, pajangan dari gading, pajangan dari bulu burung merak dan binatang/hewan yang diawetkan.","47782","Rendah","NIB","Tidak ada","Berlaku selama Pelaku usaha menjalankan Kegiatan Usaha","Bupati/Walikota, Gubernur","1. Memiliki atau menguasai tempat usaha dengan alamat yang benar, tetap, dan jelas.
+2. Menerapkan standar K3L
+3. Menyampaikan laporan kegiatan usaha kepada Pemerintah Pusat",,,,,"PERDAGANGAN ECERAN BARANG KERAJINAN DARI KULIT, TULANG, TANDUK, GADING, BULU DAN BINATANG/HEWAN YANG DIAWETKAN",
+"38","G","Perdagangan","Suvenir / Kerajinan dari Logam","barang kerajinan dari logam, seperti vas bunga, patung, tempat lilin, piala, medali dan gantungan kunci.","47783","Rendah","NIB","Tidak ada","Berlaku selama Pelaku usaha menjalankan Kegiatan Usaha","Bupati/Walikota, Gubernur","1. Memiliki atau menguasai tempat usaha dengan alamat yang benar, tetap, dan jelas.
+2. Menerapkan standar K3L
+3. Menyampaikan laporan kegiatan usaha kepada Pemerintah Pusat",,,,,"PERDAGANGAN ECERAN BARANG KERAJINAN DARI LOGAM",
+"39","G","Perdagangan","Suvenir / Kerajinan dari Keramik","barang kerajinan dari keramik, seperti patung, vas bunga, asbak, tempat sirih, celengan dan pot bung","47784","Rendah","NIB","Tidak ada","Berlaku selama Pelaku usaha menjalankan Kegiatan Usaha","Bupati/Walikota, Gubernur","1. Memiliki atau menguasai tempat usaha dengan alamat yang benar, tetap, dan jelas.
+2. Menerapkan standar K3L
+3. Menyampaikan laporan kegiatan usaha kepada Pemerintah Pusat",,,,,"PERDAGANGAN ECERAN BARANG KERAJINAN DARI KERAMIK",
+"40","G","Perdagangan","Lukisan"," lukisan, seperti lukisan orang, lukisan binatang dan lukisan pemandangan. Termasuk kegiatan galeri kesenian yang menjual lukisan.","47785","Rendah","NIB","Tidak ada","Berlaku selama Pelaku usaha menjalankan Kegiatan Usaha","Bupati/Walikota, Gubernur","1. Memiliki atau menguasai tempat usaha dengan alamat yang benar, tetap, dan jelas.
+2. Menerapkan standar K3L
+3. Menyampaikan laporan kegiatan usaha kepada Pemerintah Pusat",,,,,"PERDAGANGAN ECERAN LUKISAN",
+"41","G","Perdagangan","Pedagang Kaki Lima dan Los Pasar/Toko- Tekstil","(kain tenun (kain sarung katun, kain sarung polister, kain suiting sutera, kain suiting serat campuran), kain cetak (kain cetak kapas, kain cetak polyamida, kain kedap air), kain batik (kain batik tulis, kain batik cap, kain batik kombinasi tulis dan cap) dan kain rajut (kain rajut wol, kain rajut rayon, kain rajut wol/kapas).)","47831","Rendah","NIB","Tidak ada","Berlaku selama Pelaku usaha menjalankan Kegiatan Usaha","Bupati/Walikota, Gubernur","1. Memiliki atau menguasai tempat usaha dengan alamat yang benar, tetap, dan jelas.
+2. Menerapkan standar K3L
+3. Menyampaikan laporan kegiatan usaha kepada Pemerintah Pusat",,,,,"PERDAGANGAN ECERAN KAKI LIMA DAN LOS PASAR TEKSTIL",
+"42","G","Perdagangan","Pedagang Kaki Lima dan Los Pasar/Toko - Pakaian","(kemeja, celana, jas, mantel, jaket, piyama, kebaya, blus, rok, daster, singlet, kutang/BH, gaun, rok dalam, baju bayi, pakaian tari, pakaian adat, mukena dan jubah)","47832","Rendah","NIB","Tidak ada","Berlaku selama Pelaku usaha menjalankan Kegiatan Usaha","Bupati/Walikota, Gubernur","1. Memiliki atau menguasai tempat usaha dengan alamat yang benar, tetap, dan jelas.
+2. Menerapkan standar K3L
+3. Menyampaikan laporan kegiatan usaha kepada Pemerintah Pusat",,,,,"PERDAGANGAN ECERAN KAKI LIMA DAN LOS PASAR PAKAIAN",
+"43","G","Perdagangan","Pedagang Kaki Lima dan Los Pasar/Toko - Sepatu, Sandal dan Alas Kaki Lainnya","sepatu laki-laki dewasa, sepatu perempuan dewasa, sepatu anak, sepatu olahraga, sepatu sandal, sandal, selop dan sepatu kesehatan","47833","Rendah","NIB","Tidak ada","Berlaku selama Pelaku usaha menjalankan Kegiatan Usaha","Bupati/Walikota, Gubernur","1. Memiliki atau menguasai tempat usaha dengan alamat yang benar, tetap, dan jelas.
+2. Menerapkan standar K3L
+3. Menyampaikan laporan kegiatan usaha kepada Pemerintah Pusat",,,,,"PERDAGANGAN ECERAN KAKI LIMA DAN LOS PASAR SEPATU, SANDAL DAN ALAS KAKI LAINNYA",
+"44","G","Perdagangan","Pedagang Kaki Lima dan Los Pasar - Pelengkap Pakaian dan Benang","(selendang, kerudung, sapu tangan, ikat kepala, blangkon, peci, topi, dasi, ikat pinggang, cadar, sarung tangan, handuk, dan selimut. Termasuk juga perdagangan eceran kancing baju, risleting dan benang jahit)","47834","Rendah","NIB","Tidak ada","Berlaku selama Pelaku usaha menjalankan Kegiatan Usaha","Bupati/Walikota, Gubernur","1. Memiliki atau menguasai tempat usaha dengan alamat yang benar, tetap, dan jelas.
+2. Menerapkan standar K3L
+3. Menyampaikan laporan kegiatan usaha kepada Pemerintah Pusat",,,,,"PERDAGANGAN ECERAN KAKI LIMA DAN LOS PASAR PELENGKAP PAKAIAN DAN BENANG",
+"45","G","Perdagangan","Pedagang Kaki Lima dan Los Pasar/Toko-Farmasi","(seperti obat-obat untuk penyakit kulit, mata, gigi, telinga, saluran pernapasan, saluran pencernaan, darah tinggi, kelainan hormon dan vitamin-vitamin, termasuk juga barang keperluan kesehatan dari karet, antara lain kondom, alat sedot susu ibu, dot susu, kantong darah, sarung tangan untuk pembedahan, pipet karet, alat keluarga berencana dan sumbat karet untuk botol kecil (vial) farmasi)
+","47842","Tinggi","Izin","1. Administrasi.
+2. Bangunan.
+3. Lokasi.
+4. Penjelasan lebih rinci dapat dilihat pada Peraturan Menteri Kesehatan 14 Tahun 2021
+5. Sarana, prasana dan peralatan.
+6. SDM.","5 Tahun","Bupati/walikota","1. Mengajukan permohonan perubahan izin, jika terdapat: a. Perubahan TTK penanggung jawab. b. Perubahan nama Toko Obat. c. Perubahan alamat/lokasi. d. Perubahan nama perusahaan (untuk pelaku usaha non perseorangan).
+2. Menyampaikan laporan pelayanan kefarmasian.
+3. Standar pelayanan kefarmasian di Toko Obat.",,,,,"PERDAGANGAN ECERAN KAKI LIMA DAN LOS PASAR FARMASI",
+"46","G","Perdagangan","Pedagang Kaki Lima dan Los Pasar/Toko-Obat Tradisional"," (berbagai macam jamu (obat tradisional) yang bahannya berasal dari tumbuh-tumbuhan, hewan atau mineral misalnya yang berbentuk pil, kapsul, bubuk, dan bentuk cair)","47843","Menengah Rendah","Sertifikat Standar","1. Administrasi Umum
+2. Penjelasan lebih rinci dapat dilihat pada Peraturan Menteri Kesehatan 14 Tahun 2021","Berlaku selama Pelaku usaha menjalankan Kegiatan Usaha","Bupati/walikota","1. Laporan kegiatan usaha secara berkala setiap 6 bulan.
+2. Mengedarkan produk obat tradisional yang telah memiliki izin edar sesuai ketentuan; dan
+3. Standar Pedagang Kaki Lima Obat Tradisional: aspek dokumentasi;
+4. Standar Toko Obat Tradisional (di los pasar): aspek dokumentasi dan aspek penyimpanan;",,,,,"PERDAGANGAN ECERAN KAKI LIMA DAN LOS PASAR OBAT TRADISIONAL",
+"47","G","Perdagangan","Pedagang Kaki Lima dan Los Pasar/Toko-Kosmetik","(kosmetik untuk tata rias muka (eye shadow, maskara, krim wajah, lipstik, lipliner), preparat wangi-wangian (cologne, toilet water, parfum), preparat rambut (sampo, tonik rambut, minyak rambut), preparat kuku (base coat, nail polish, nail cream, cuticle remover), preparat perawat kulit (baby oil, cleansing lotion, masker, krim kaki), preparat untuk kebersihan badan (deodoran semprot, deodoran krim, douches), preparat cukur (sabun cukur, shaving cream), kosmetik tradisional (bedak, mangir, lulur) dan kosmetik lainnya antara lain bedak badan, kapas kecantikan dan baby powder)","47844","Menengah Rendah","Sertifikat Standar","1. Administrasi Umum
+2. Penjelasan lebih rinci dapat dilihat pada Peraturan Menteri Kesehatan 14 Tahun 2021","Berlaku selama Pelaku usaha menjalankan Kegiatan Usaha","Bupati/walikota","1. Laporan kegiatan usaha secara berkala setiap 6 bulan.
+2. Mengedarkan produk kosmetika yang telah memiliki izin edar/ notifikasi sesuai ketentuan; dan
+3. Standar Toko Kosmetika (di los pasar): aspek dokumentasi dan aspek penyimpanan;",,,,,"PERDAGANGAN ECERAN KAKI LIMA DAN LOS PASAR KOSMETIK",
+"48","G","Perdagangan","Pedagang Kaki Lima dan Los Pasar/Toko-Aromatik/ Penyegar","(minyak kenanga, minyak sereh, minyak kayu putih, minyak cendana, minyak lawang, minyak tengkawang, minyak gandapura, minyak jarak, minyak kapulaga, minyak pala, minyak delas dan minyak akar wangi)","47846","Rendah","NIB","Tidak ada","Berlaku selama Pelaku usaha menjalankan Kegiatan Usaha","Bupati/Walikota, Gubernur","1. Memiliki atau menguasai tempat usaha dengan alamat yang benar, tetap, dan jelas.
+2. Menerapkan standar K3L
+3. Menyampaikan laporan kegiatan usaha kepada Pemerintah Pusat",,,,,"PERDAGANGAN ECERAN KAKI LIMA DAN LOS PASAR AROMATIK/PENYEGAR (MINYAK ATSIRI)",
+"49","G","Perdagangan","Pedagang Kaki Lima dan Los Pasar/Toko-Barang Perhiasan"," cincin, kalung, gelang, giwang (anting-anting), tusuk konde peniti, bross, ikat pinggang dan kancing dari logam mulia (platina, emas dan perak).","47852","Rendah","NIB","Tidak ada","Berlaku selama Pelaku usaha menjalankan Kegiatan Usaha","Bupati/Walikota, Gubernur","1. Memiliki atau menguasai tempat usaha dengan alamat yang benar, tetap, dan jelas.
+2. Menerapkan standar K3L
+3. Menyampaikan laporan kegiatan usaha kepada Pemerintah Pusat",,,,,"PERDAGANGAN ECERAN KAKI LIMA DAN LOS PASAR BARANG PERHIASAN",
+"50","G","Perdagangan","Pedagang Kaki Lima dan Los Pasar/Toko-Alat Fotografi, Alat Optik dan Perlengkapannya","kamera foto, kamera sinematografi, proyektor sinematografi, pesawat rekam suara, pesawat reproduksi suara proyektor gambar, over head projector, aparat cahaya kilat fotografi, frame kamera, camera bodies, perlengkapan proyektor gambar, dan cassete film transfer, kaca mata pengelas, teropong monokuler, teropong binokuler, kaca pembesar, kaca pengintip, strereoskop dan mikroskop.","47875","Rendah","NIB","Tidak ada","Berlaku selama Pelaku usaha menjalankan Kegiatan Usaha","Bupati/Walikota, Gubernur","1. Memiliki atau menguasai tempat usaha dengan alamat yang benar, tetap, dan jelas.
+2. Menerapkan standar K3L
+3. Menyampaikan laporan kegiatan usaha kepada Pemerintah Pusat",,,,,"PERDAGANGAN ECERAN KAKI LIMA DAN LOS PASAR ALAT FOTOGRAFI, ALAT OPTIK DAN PERLENGKAPANNYA",
+"51","I","Penyediaan Akomodasi dan Penyediaan Makanan dan Minuman","Restoran","menyajikan makanan dan minuman untuk dikonsumsi di tempat usahanya, bertempat di sebagian atau seluruh bangunan permanen, dilengkapi dengan jasa pelayanan meliputi memasak dan menyajikan sesuai pesanan","56101","Rendah","NIB","Penjelasan lebih rinci dapat dilihat pada peraturan Permen Pariwisata dan Ekonomi Kreatif No. 4 Tahun 2021","Berlaku selama Pelaku usaha menjalankan Kegiatan Usaha","Bupati/Walikota, Gubernur, Menteri/Kepala Badan","1. Sertifikat Laik Sehat
+2. Sertifikat Standar K3L
+3. SPPL",,,,,"RESTORAN",
+"52","I","Penyediaan Akomodasi dan Penyediaan Makanan dan Minuman","Rumah/Warung Makan","jasa penyediaan makanan dan minuman untuk dikonsumsi di tempat usahanya yang bertempat di sebagian atau seluruh bangunan tetap (tidak berpindah-pindah), yang menyajikan makanan dan minuman di tempat usahanya","56102","Rendah","NIB","Penjelasan lebih rinci dapat dilihat pada peraturan Permen Pariwisata dan Ekonomi Kreatif No. 4 Tahun 2021","Berlaku selama Pelaku usaha menjalankan Kegiatan Usaha","Bupati/Walikota","Sertifikat Standar K3L",,,,,"RUMAH/WARUNG MAKAN",
+"53","I","Penyediaan Akomodasi dan Penyediaan Makanan dan Minuman","Kedai Makanan","jasa pangan yang menjual dan menyajikan makanan siap dikonsumsi yang melalui proses pembuatan di tempat tetap yang dapat dipindah-pindahkan atau dibongkar pasang, biasanya dengan menggunakan tenda, seperti kedai seafood, pecel ayam dan lain-lain","56103","Rendah","NIB","Penjelasan lebih rinci dapat dilihat pada peraturan Permen Pariwisata dan Ekonomi Kreatif No. 4 Tahun 2021","Berlaku selama Pelaku usaha menjalankan Kegiatan Usaha","Bupati/Walikota","Sertifikat Standar K3L",,,,,"KEDAI MAKANAN",
+"54","I","Penyediaan Akomodasi dan Penyediaan Makanan dan Minuman","Penjual Makanan Keliling/ Gerobakan","usaha jasa pangan yang menjual dan menyajikan makanan siap dikonsumsi yang didahului dengan proses pembuatan dan biasanya dijual dengan cara berkeliling, seperti tukang bakso keliling, tukang gorengan keliling, tukang otak-otak keliling, tukang empek-empek keliling dan lain-lain.","56104","Rendah","NIB","Penjelasan lebih rinci dapat dilihat pada peraturan Permen Pariwisata dan Ekonomi Kreatif No. 4 Tahun 2021","Berlaku selama Pelaku usaha menjalankan Kegiatan Usaha","Bupati/Walikota","Sertifikat Standar K3L",,,,,"PENYEDIAAN MAKANAN KELILING/TEMPAT TIDAK TETAP",
+"55","I","Penyediaan Akomodasi dan Penyediaan Makanan dan Minuman","Cake & Bakery, Food Truck, Food Court","usaha cake dan bakery dengan jasa pelayanan, food court, food truck, food stall.","56109","Rendah","NIB","Penjelasan lebih rinci dapat dilihat pada peraturan Permen Pariwisata dan Ekonomi Kreatif No. 4 Tahun 2021","Berlaku selama Pelaku usaha menjalankan Kegiatan Usaha","Bupati/Walikota","Sertifikat Standar K3L",,,,,"RESTORAN DAN PENYEDIAAN MAKANAN KELILING LAINNYA",
+"56","I","Penyediaan Akomodasi dan Penyediaan Makanan dan Minuman","Jasa Catering","mencakup kegiatan yang menyediakan jasa makanan atas dasar kontrak perjanjian dengan pelanggan, lokasi ditentukan oleh pelanggan untuk suatu event tertentu. Biasanya makanan saji diantar ke tempat kerja, pesta, seminar, rapat, dan sejenisnya berikut pramusaji yang akan melayani tamu-tamu/peserta seminar atau rapat pada saat pesta, seminar/kegiatan acara berlangsung","56210","Menengah Tinggi","Sertifikat Standar","1.. Penjelasan lebih rinci dapat dilihat pada peraturan Permen Pariwisata dan Ekonomi Kreatif No. 4 Tahun 2021
+2. SPPL","5 Tahun","Gubernur","1. Sertifikat Laik Sehat
+2. Sertifikat Standar Usaha",,,,,"JASA BOGA UNTUK SUATU EVENT TERTENTU (EVENT CATERING)",
+"57","I","Penyediaan Akomodasi dan Penyediaan Makanan dan Minuman","Cafe / Rumah Minum","jenis usaha penyediaan utamanya minuman baik panas maupun dingin dikonsumsi di tempat usahanya, bertempat di sebagian atau seluruh bangunan permanen, baik dilengkapi dengan peralatan/perlengkapan untuk proses pembuatan dan penyimpanan maupun tidak dan baik telah mendapatkan surat keputusan sebagai rumah minum dari instansi yang membinanya maupun belum.","56303","Rendah","NIB","Penjelasan lebih rinci dapat dilihat pada peraturan Permen Pariwisata dan Ekonomi Kreatif No. 4 Tahun 2021","Berlaku selama Pelaku usaha menjalankan Kegiatan Usaha","Bupati/Walikota","Sertifikat Standar K3L",,,,,"RUMAH MINUM/KAFE",
+"58","I","Penyediaan Akomodasi dan Penyediaan Makanan dan Minuman","Warung Kopi / Kedai Kopi , Kedai Jus dan Minuman Lainnya","usaha penyediaan jasa pelayanan minum yang utamanya menyajikan minuman siap dikonsumsi yang melalui proses pembuatan di tempat tetap yang dapat dipindah-pindahkan atau dibongkar pasang, biasanya dengan menggunakan tenda, seperti kedai kopi, kedai jus dan minuman lainnya.","56304","Rendah","NIB","Penjelasan lebih rinci dapat dilihat pada peraturan Permen Pariwisata dan Ekonomi Kreatif No. 4 Tahun 2021","Berlaku selama Pelaku usaha menjalankan Kegiatan Usaha","Bupati/Walikota","Sertifikat Standar K3L",,,,,"KEDAI MINUMAN",
+"59","I","Penyediaan Akomodasi dan Penyediaan Makanan dan Minuman","Kedai Jamu","jenis usaha yang bertempat di sebagian atau seluruh bangunan permanen yang menjual dan menyajikan minuman jamu atau obat tradisional untuk umum di tempat usahanya, seperti Kedai Jamu","56305","Menengah Rendah","Sertifikat Standar","1. Administrasi Umum
+2. Penjelasan lebih rinci dapat dilihat pada Peraturan Menteri Kesehatan 14 Tahun 2021","Berlaku selama Pelaku usaha menjalankan Kegiatan Usaha","Bupati/Walikota","1. Laporan kegiatan usaha secara berkala setiap 6 bulan.
+2. Menggunakan produk obat tradisional yang telah memiliki izin edar sesuai ketentuan dan/atau menggunakan jamu segar yang memenuhi persyaratan keamanan dan memiliki manfaat empiris; dan
+3. Standar Kedai Jamu/ Depot Jamu: aspek sanitasi dan higiene dan aspek dokumentasi dalam meracik dan menyajikan Jamu",,,,,"RUMAH/KEDAI OBAT TRADISIONAL",
+"60","I","Penyediaan Akomodasi dan Penyediaan Makanan dan Minuman","Penjual Minuman Keliling/ Gerobakan","usaha penyediaan jasa pelayanan minum yang menyajikan minuman siap dikonsumsi yang didahului dengan proses pembuatan dan biasanya dijual dengan cara berkeliling, seperti penyedia minuman es doger, penyedia minuman es cincau, usaha jamu gendong dan lain-lain","56306","Rendah","NIB","Penjelasan lebih rinci dapat dilihat pada peraturan Permen Pariwisata dan Ekonomi Kreatif No. 4 Tahun 2021","Berlaku selama Pelaku usaha menjalankan Kegiatan Usaha","Bupati/Walikota","Sertifikat Standar K3L",,,,,"PENYEDIAAN MINUMAN KELILING/TEMPAT TIDAK TETAP",
+"61","N","Jasa","Penyewaan Alat Pesta","Sewa Guna usaha untuk keperluan pesta, seperti tenda, kursi tamu, kursi pelamin dan dekor serta kostum, peralatan makan dan saji, peralatan musik dan perlengkapan pesta lainnya.","77291","Tinggi","Izin","Sesuai Peraturan Menteri Perdagangan mengenai aktivitas penyewaan dan sewa guna usaha tanpa hak opsi alat pesta","Berlaku selama Pelaku usaha menjalankan Kegiatan Usaha","Bupati/Walikota, Gubernur","Tidak ada",,,,,"AKTIVITAS PENYEWAAN DAN SEWA GUNA USAHA TANPA HAK OPSI ALAT PESTA",
+"62","N","Jasa","Agen Perjalanan Wisata","perantara penjualan paket wisata, baik secara daring (online) maupun luring (offline), yang dikemas oleh biro perjalanan wisata; memesan tiket angkutan darat, laut, dan udara, baik untuk tujuan dalam negeri maupun luar negeri; memesan akomodasi, restoran, dan tiket pertunjukan seni budaya, serta kunjungan ke destinasi atau daya tarik wisata; dan mengurus dokumen perjalanan berupa paspor dan visa atau dokumen lain yang dipersamakan","79111","Rendah","NIB","Tidak Ada","Berlaku selama Pelaku usaha menjalankan Kegiatan Usaha","Bupati/Walikota","Sertifikat Standar K3L",,,,,"AKTIVITAS AGEN PERJALANAN WISATA",
+"63","N","Jasa","Agen Perjalanan Ibadah Umroh dan Haji Khusus"," perantara penjualan paket ibadah umroh dan haji khusus, baik secara daring (online) maupun luring (offline), yang dikemas oleh biro perjalanan ibadah umroh dan haji khusus; memesan tiket angkutan darat, laut, dan udara, baik untuk tujuan dalam negeri maupun luar negeri; memesan akomodasi, restoran, dan tiket pertunjukan seni budaya, serta kunjungan ke destinasi atau daya tarik wisata; dan mengurus dokumen perjalanan berupa paspor dan visa atau dokumen lain yang dipersamakan.","79112","Tinggi","Izin","Sesuai Peraturan Menteri Perdagangan mengenai aktivitas agen perjalanan ibadah umroh dan haji khusus","Berlaku selama Pelaku usaha menjalankan Kegiatan Usaha","Menteri/ Kepala Badan","Tidak ada",,,,,"AKTIVITAS AGEN PERJALANAN IBADAH UMROH DAN HAJI KHUSUS",
+"64","N","Jasa","Biro Perjalanan Wisata","usaha yang kegiatannya melakukan perencanaan dan pengemasan komponen-komponen perjalanan wisata termasuk wisata alam, yang meliputi sarana wisata, destinasi atau daya tarik wisata dan jasa pariwisata lainnya terutama yang terdapat di wilayah Indonesia dalam bentuk paket wisata, melakukan penyelenggaraan dan penjualan paket wisata dengan cara menyalurkan melalui agen perjalanan dan atau menjual langsung kepada wisatawan atau konsumen, melakukan penyediaan layanan pramuwisata yang berhubungan dengan paket wisata yang dijual, baik secara daring (online) maupun luring (offline), melakukan penyediaan layanan angkutan wisata, melakukan pemesanan akomodasi, restoran, tempat konvensi, dan tiket penjualan seni budaya serta kunjungan ke daya tarik wisata, melakukan pengurusan dokumen perjalanan berupa paspor dan visa atau dokumen lain yang dipersamakan.","79121","Menengah Rendah","Sertifikat Standar","Tidak Ada","Berlaku selama Pelaku usaha menjalankan Kegiatan Usaha","Bupati/Walikota","Sertifikat Standar K3L",,,,,"AKTIVITAS BIRO PERJALANAN WISATA",
+"65","N","Jasa","Jasa Fotokopi, Penyiapan Dokumen dan Aktivitas Khusus Penunjang Kantor Lainnya","penyiapan dokumen, editing dan koreksi dokumen, pengetikan, pengolahan kata atau desktop publishing, jasa penunjang sekretariat, perekaman dokumen dan jasa sekretariat lainnya, penulisan surat atau ringkasan, persewaan kotak surat dan jasa postal dan surat menyurat lainnya (kecuali direct mail advertising), jasa fotokopi, penggandaan, blue printing, jasa pengolah kata, jasa penggandaan dokumen lain yang juga menyediakan jasa pencetakan, seperti pencetakan offset, pencetakan cepat, pencetakan digital dan pencetakan prepress.","82190","Rendah","NIB","Tidak Ada","Berlaku selama Pelaku usaha menjalankan Kegiatan Usaha","Bupati/Walikota, Gubernur","Tidak ada",,,,,"AKTIVITAS FOTOKOPI, PENYIAPAN DOKUMEN DAN AKTIVITAS KHUSUS PENUNJANG KANTOR LAINNYA",
+"66","R","Jasa","Sanggar Tari, Teater, Kesenian Daerah","usaha menyelenggarakan pertunjukan kesenian dan hiburan panggung, seperti pertunjukan drama/teater, pagelaran musik, opera, sandiwara, pantomim, tari, perkumpulan kesenian daerah (wayang orang, lenong), jasa hiburan band, orchestra, kegiatan sastra dan sejenisnya","90011","Rendah","NIB","Tidak Ada","Berlaku selama Pelaku usaha menjalankan Kegiatan Usaha","Bupati/Walikota, Gubernur","Sertifikat standar K3L",,,,,"AKTIVITAS SENI PERTUNJUKAN",
+"67","S","Jasa","Reparasi Komputer dan Peralatan Sejenisnya","Jasa reparasi dan perawatan komputer dan peralatannya, seperti komputer desktop, laptop, disk drive magnetik, flash drives dan media penyimpanan lain, disk drive optik (CD-RW, CD-ROM, DVD-ROM, DVD-RW), printer, monitor, keyboard, mouse, joysticks dan trackball, modem komputer internal dan eksternal, terminal komputer, server komputer, scanner termasuk scanner bar code, pembaca smart card, virtual reality helmet dan proyektor komputer. Termasuk jasa reparasi dan perawatan terminal komputer seperti automatic teller machine (ATM), terminal point of sale (POS), yang tidak dioperasikan secara mekanik dan komputer genggam (PDA)","95110","Rendah","NIB","Penjelasan detail dari masing-masing persyaratan dapat dilihat pada Peraturan Menteri Perindustrian No 9 Tahun 202","Berlaku selama Pelaku usaha menjalankan Kegiatan Usaha","Bupati/Walikota, Gubernur","1. Memenuhi SNI, Spesifikasi Teknis, dan/atau Pedoman Tata Cara yang diberlakukan secara wajib (bagi produk yang telah diberlakukan SNI, Spesifikasi Teknis, dan/atau Pedoman Tata Cara secara wajib);
+2. Memiliki Akun Sistem Informasi Industri Nasional;
+3. Menyampaikan data industri yang akurat, lengkap, dan tepat waktu secara berkala yang disampaikan melalui Sistem Informasi Industri Nasional;",,,,,"REPARASI KOMPUTER DAN PERALATAN SEJENISNYA",
+"68","S","Jasa","Reparasi Handphone","reparasi perangkat telekomunikasi tanpa kabel (telepon seluler, RFID, komputer tablet, komputer genggam, modem nirkabel, alat pelacak kendaraan); reparasi perangkat telekomunikasi kabel (mesin FAX, pesawat telepon analog, ADSL/HDSL, PABX, modem, router, bridges); reparasi peralatan transmisi berbasis kabel (sentral telepon analog); reparasi perangkat transmisi radio (microwave link, Studio To Transmitter Link/STL, Trans Horizon Link/Troposcatter); reparasi radio dua arah (komunikasi radio trunking, komunikasi radio konvensional, walky talky); dan reparasi perangkat pengirim dan/atau penerima radio/transceiver (perangkat pemancar TV siaran, pesawat TV/smart TV, radio siaran, perangkat pemancar dan penerima jaringan bergerak seluler, dan kamera video)","95120","Rendah","NIB","Penjelasan detail dari masing-masing persyaratan dapat dilihat pada Peraturan Menteri Perindustrian No 9 Tahun 2021","Berlaku selama Pelaku usaha menjalankan Kegiatan Usaha","Bupati/Walikota, Gubernur, Menteri/Kepala Badan","1. Memenuhi SNI, Spesifikasi Teknis, dan/atau Pedoman Tata Cara yang diberlakukan secara wajib (bagi produk yang telah diberlakukan SNI, Spesifikasi Teknis, dan/atau Pedoman Tata Cara secara wajib);
+2. Memiliki Akun Sistem Informasi Industri Nasional;
+3. Menyampaikan data industri yang akurat, lengkap, dan tepat waktu secara berkala yang disampaikan melalui Sistem Informasi Industri Nasional;",,,,,"REPARASI PERALATAN KOMUNIKASI",
+"69","S","Jasa","Reparasi Peralatan Rumah Tangga"," perawatan peralatan rumah tangga, seperti kulkas, kompor, mesin cuci, pengering pakaian, pendingin ruangan (AC), seterika listrik, alat penghisap debu dan berbagai barang/perabot listrik lainnya untuk keperluan rumah tangga. Termasuk jasa reparasi dan perawatan peralatan rumah dan kebun, seperti mesin pemotong rumput, edger, penyapu salju dan daun, trimmer dan sebagainya","95220","Rendah","NIB","Penjelasan detail dari masing-masing persyaratan dapat dilihat pada Peraturan Menteri Perindustrian No 9 Tahun 2021","Berlaku selama Pelaku usaha menjalankan Kegiatan Usaha","Bupati/Walikota, Gubernur, Menteri/Kepala Badan","1. Memenuhi SNI, Spesifikasi Teknis, dan/atau Pedoman Tata Cara yang diberlakukan secara wajib (bagi produk yang telah diberlakukan SNI, Spesifikasi Teknis, dan/atau Pedoman Tata Cara secara wajib);
+2. Memiliki Akun Sistem Informasi Industri Nasional;
+3. Menyampaikan data industri yang akurat, lengkap, dan tepat waktu secara berkala yang disampaikan melalui Sistem Informasi Industri Nasional;",,,,,"REPARASI PERALATAN RUMAH TANGGA DAN PERALATAN RUMAH DAN KEBUN",
+"70","S","Jasa","Reparasi Furnitur dan Perlengkapan Rumah","jasa reparasi furnitur dan perlengkapan rumah, seperti pelapisan, penyelesaian, reparasi dan pemulihan kembali perabot dan perlengkapan rumah termasuk perabot kantor dan perakitan perabotan self-standing","95240","Rendah","NIB","Penjelasan detail dari masing-masing persyaratan dapat dilihat pada Peraturan Menteri Perindustrian No 9 Tahun 2021","Berlaku selama Pelaku usaha menjalankan Kegiatan Usaha","Bupati/Walikota, Gubernur, Menteri/Kepala Badan","1. Memenuhi SNI, Spesifikasi Teknis, dan/atau Pedoman Tata Cara yang diberlakukan secara wajib (bagi produk yang telah diberlakukan SNI, Spesifikasi Teknis, dan/atau Pedoman Tata Cara secara wajib);
+2. Memiliki Akun Sistem Informasi Industri Nasional;
+3. Menyampaikan data industri yang akurat, lengkap, dan tepat waktu secara berkala yang disampaikan melalui Sistem Informasi Industri Nasional;",,,,,"REPARASI FURNITURE DAN PERLENGKAPAN RUMAH",
+"71","S","Jasa","Vermak Pakaian","usaha vermak pakaian, yang melayani masyarakat umum dengan tujuan komersil","95291","Rendah","NIB","Penjelasan detail dari masing-masing persyaratan dapat dilihat pada Peraturan Menteri Perindustrian No 9 Tahun 2021","Berlaku selama Pelaku usaha menjalankan Kegiatan Usaha","Bupati/Walikota, Gubernur, Menteri/Kepala Badan","Tidak ada",,,,,"AKTIVITAS VERMAK PAKAIAN",
+"72","S","Jasa","Pangkas Rambut ","Jasa pemangkas dan perawatan rambut yang melayani masyarakat umum, termasuk juga pemangkas kumis, jambang maupun jenggot, yang biasanya dilakukan oleh perorangan. Umumnya untuk kaum pria, seperti barber shop.","96111","Menengah Rendah","Sertifikat Standar","Tidak Ada","Berlaku selama Pelaku usaha menjalankan Kegiatan Usaha","Bupati/Walikota, Gubernur","Tidak ada",,,,,"AKTIVITAS PANGKAS RAMBUT",
+"73","S","Jasa","Salon Kecantikan"," Jasa pemeliharaan rambut dan perawatan kecantikan, seperti perawatan muka dan kulit muka, pijat muka, make-up, manikur, pedikur, pencucian, perapian dan pemotongan, penataan, pencelupan, pewarnaan, pengeritingan, pelurusan dan kegiatan serupa untuk rambut pria dan wanita dan jasa salon sejenisnya.","96112","Menengah Rendah","Sertifikat Standar","Tidak Ada","Berlaku selama Pelaku usaha menjalankan Kegiatan Usaha","Bupati/Walikota, Gubernur, Menteri/Kepala Badan","Tidak ada",,,,,"AKTIVITAS SALON KECANTIKAN",
+"74","S","Jasa","Laundry","jasa pelayanan pencucian dan dry cleaning, penatu, pencelupan dan tisi barang-barang tekstil jadi (termasuk berbahan kulit bulu binatang) dan tekstil lainnya untuk keperluan rumah tangga maupun industri perorangan, dilakukan dengan peralatan mekanik, baik yang dioperasikan dengan tangan atau dengan koin, seperti taplak meja, seprei, karpet, termasuk juga pakaian dan barang tekstil jadi. Termasuk kegiatan pencucian (shampooing) carpet, dan rug serta curtain gorden; jasa pengumpulan penatu dan pengirimannya; jasa penyediaan linen, seragam kerja dan barang lain yang terkait oleh penatu; reparasi dan alterasi atau pengubahan kecil dari pakaian atau tekstil lain yang terkait dengan pencucian","96200","Rendah","NIB","Tidak Ada","Berlaku selama Pelaku usaha menjalankan Kegiatan Usaha","Bupati/Walikota, Gubernur, Menteri/Kepala Badan","Tidak ada",,,,,"AKTIVITAS PENATU",
+"75","A","PERTANIAN, KEHUTANAN DAN PERIKANAN","PERTANIAN PADI HIBRIDA","pertanian padi hibrida mulai dari kegiatan pengolahan lahan, penyemaian, penanaman, pemeliharaan, dan juga  pemanenan dan pasca panen jika menjadi satu kesatuan kegiatan sampai dengan dihasilkan komoditas gabah kering panen (GKP).","01121",,,"Usaha Budi Daya meliputi antara lain penyediaan saprodi yang tepat, pertanaman, pemeliharaan, panen dan/atau pasca panen:
+1. Rencana Kerja usaha budidaya
+2. Bukti penguasaan lahan
+3. Perizinan lingkungan
+
+Usaha perbenihan:
+1. Keterangan Teknis sebagai produsen atau pengedar benih dari institusi pengawasan dan sertifikasi benih
+2. Keterangan memiliki atau menguasai saranan untuk produksi benih atau untuk peredaran benih.
+3. Keterangan memiliki tenaga kerja yang mempunyai pengetahuan dan keterampilan di bidang perbenihan
+4. Tempat usaha produksi atau peredaran benih sesuai dengan persyaratan usaha
+5. Membuktikan lokasi produksi benih bukan daerah endemis (akan disediakan informasi spasial).
+6. Perizinan lingkungan",,"- Pelepasan Varietas Tanaman Pangan: Menteri/Kepala Badan","Usaha Budi Daya meliputi antara lain penyediaan saprodi yang tepat, pertanaman, pemeliharaan, panen dan/atau pasca panen:
+1. Menerapkan budidaya tanaman pangan yang baiik dan benar (good agriculture practices)
+
+
+Usaha Perbenihan:
+1. Menerapkan budidaya tanaman pangan yang baiik dan benar (good agriculture practices)
+2. Menerapkan standar mutu benih
+3. Membuktikan lokasi produksi benih bukan daerah endemis (akan disediakan informasi spasial)",,,,,"PERTANIAN PADI HIBRIDA",
+"76","A","PERTANIAN, KEHUTANAN DAN PERIKANAN","PERTANIAN PADI INBRIDA","pertanian padi bukan hibrida mulai dari kegiatan pengolahan lahan, penyemaian, penanaman, pemeliharaan, dan juga  pemanenan dan pasca panen jika menjadi satu kesatuan kegiatan sampai dengan dihasilkan komoditas gabah kering panen (GKP).","01122",,,"Usaha Budi Daya meliputi antara lain penyediaan saprodi yang tepat, pertanaman, pemeliharaan, panen dan/atau pasca panen:
+1. Rencana Kerja usaha budidaya
+2. Bukti penguasaan lahan
+3. Perizinan lingkungan
+
+Usaha perbenihan:
+1. Keterangan Teknis sebagai produsen atau pengedar benih dari institusi pengawasan dan sertifikasi benih
+2. Keterangan memiliki atau menguasai saranan untuk produksi benih atau untuk peredaran benih.
+3. Keterangan memiliki tenaga kerja yang mempunyai pengetahuan dan keterampilan di bidang perbenihan
+4. Tempat usaha produksi atau peredaran benih sesuai dengan persyaratan usaha
+5. Membuktikan lokasi produksi benih bukan daerah endemis (akan disediakan informasi spasial).
+6. Perizinan lingkungan",,"- Pelepasan Varietas Tanaman Pangan: Menteri/Kepala Badan","Usaha Budi Daya meliputi antara lain penyediaan saprodi yang tepat, pertanaman, pemeliharaan, panen dan/atau pasca panen:
+1. Menerapkan budidaya tanaman pangan yang baiik dan benar (good agriculture practices)
+
+
+Usaha Perbenihan:
+1. Menerapkan budidaya tanaman pangan yang baiik dan benar (good agriculture practices)
+2. Menerapkan standar mutu benih
+3. Membuktikan lokasi produksi benih bukan daerah endemis (akan disediakan informasi spasial)",,,,,"PERTANIAN PADI INBRIDA",
+"77","A","PERTANIAN, KEHUTANAN DAN PERIKANAN","URBAN FARMING SAYUR","usaha pertanian hortikultura dan sayuran daun mulai dari kegiatan pengolahan lahan, penanaman, pemeliharaan, dan pemanenan, dan pasca panen jika menjadi satu kesatuan kegiatan tanaman hortikultura sayuran yang dipanen sekali, seperti petsai/sawi asparagus, kubis/kol, kembang kol dan brokoli, selada dan seledri/chicory daun bawang, bayam, kangkung, tumbuhan yang bunganya dimakan sebagai sayur dan sayuran daun dan batang lainnya","01131",,,"1.Persyaratan administrasi
+Persyaratan untuk Pendaftaran
+Pemohon pendaftaran varietas hortikultura melampirkan:
+- Surat permohonan bermaterai dan ditanda tangani oleh penguasa/pemilik varietas ke PPVTPP;
+- Proposal pendaftaran varietas;
+- Hasil uji keunggulan;
+- Hasil uji kebenaran;
+- Surat pernyataan kesanggu-pan untuk melaksana-kan perbanyakan benih yang memenuhi standar mutu atau persyaratan teknis minimal;
+- Surat pernyataan kesanggu-pan menjamin kebenaran varietas yang diedarkan sesuai dengan deskripsi;
+- Surat pernyataan kesanggu-pan memelihara arsip benih atau tanaman yang didaftarkan sebagai varietas asli (autentik);
+- Surat pernyataan kesanggu-pan menarik benih yang beredar apabila varietas benih tersebut tanda daftarnya dicabut;
+- Memberikan penamaan varietas yang didaftarkan sesuai dengan peraturan perundang-undangan dibidang perlindu-ngan varietas tanaman;
+- Surat jaminan pemohon bagi varietas introduksi yang menyatakan dalam jangka waktu 2 (dua) tahun setelah didaftar, benih harus diproduksi di dalam negeri, sepanjang benihnya dapat diproduksi di dalam negeri.
+
+2. Proses pemeriksaan dan penilaian varietas
+- Sekretariat TP2VH menginventarisasi dan mencatat proposal pendaftaran yang diusulkan;
+- Rapat pemeriksaan dan penilaian varietas oleh TP2VH dilakukan pada minggu pertama setiap bulan;
+- Hasil rapat pemeriksaan dan penilaian varietas oleh TP2VH dilaporkan Ke Dirjen Hortikultura;
+- Hasil pemeriksaan dan penilaian pendaftaran varietas yang dinyatakan tidak lulus, dengan surat Ketua TP2VH disampaikan ke PPVTPP untuk dikirim ke pemohon pendaftaran;
+
+3. Proses pemeriksaan dan penilaian varietas
+- Sekretariat TP2VH menginventarisasi dan mencatat proposal pendaftaran yang diusulkan
+- Rapat pemeriksaan dan penilaian varietas oleh TP2VH dilakukan pada minggu pertama setiap bulan
+- Hasil rapat pemeriksaan dan penilaian varietas oleh TP2VH dilaporkan Ke Dirjen Hortikultura
+- Hasil pemeriksaan dan penilaian pendaftaran varietas yang dinyatakan tidak lulus, dengan surat Ketua TP2VH disampaikan ke PPVTPP untuk dikirim ke pemohon pendaftaran
+
+4. Penerbitan Surat Keterangan Pendaftaran Varietas
+- Hasil pemeriksaan dan penilaian pendaftaran yang dinyatakan lulus, selanjutnya di up load di website (http://hortikultura.pertanian.go.id);
+- Jika selama pengumu-man tidak ada sanggahan dari pihak lain, diterbitkan tanda daftar.  Dan apabila ada sanggahan TP2VH melakukan klarifikasi;
+- TP2VH melaksana-kan klarifikasi dan memberikan keputusan;
+- Varietas yang telah di up load selama 30 hari dan tidak ada sanggahan dari pihak lain, akan dibuatkan Surat Keterangan Tanda Daftar yang ditanda tangani oleh Direktur Jenderal Hortikultur Kementeri Pertanian;
+- Sekretariat Pendaftaran Varietas mengiirim-kan SK Tanda Daftar yang sudah di tanda tangani ke PPVTPP untuk diteruskan ke pemohon pendaftaran.
+
+5. Penerbitan Surat Keterangan Pendaftaran Varietas
+- Hasil pemeriksaan dan penilaian pendaftaran yang dinyatakan lulus, selanjutnya di upload di website (http://hortikultura.pertanian.go.id)
+- Jika selama pengumu-man tidak ada sanggahan dari pihak lain, diterbitkan tanda daftar. Dan apabila ada sanggahan TP2VH melakukan klarifikasi
+- TP2VH melaksana-kan klarifikasi dan memberikan keputusan
+- Varietas yang telah di up load selama 30 hari dan tidak ada sanggahan dari pihak lain, akan dibuatkan Surat Keterangan Tanda Daftar yang ditanda tangani oleh Direktur Jenderal Hortikultur Kementeri Pertanian
+- Sekretariat Pendaftaran Varietas mengiirim-kan SK Tanda Daftar yang sudah di tanda tangani ke PPVTPP untuk diteruskan ke pemohon pendaftaran",,"- Pendaftaran varietas tanaman hortikultura: Menteri/Kepala Badan","Budidaya Hortikulura:
+1. Telah melakukan budidaya yang baik melalui penerapan GAP
+2. Memiliki Standar Operasional Procedure (SOP)/ standar budidaya lain (spesifik komoditas dan lokasi)
+3. Menyampaikan laporan kegiatan usaha secara periodik
+
+Perbenihan Hortikultura:
+1. Menerapkan peraturan perbenihan
+2. Melaporkan kegiatan usaha secara periodik
+3. Kemitraan dengan pelaku usaha mikro kecil
+4. Melaksanakan corporate social responsibility (CSR)",,,,,"PERTANIAN HORTIKULTURA SAYUR",
+"137","G","Perdagangan","PERDAGANGAN ECERAN KAKI LIMA DAN LOS PASAR PAKAN TERNAK, PAKAN UNGGAS DAN PAKAN IKAN","usaha perdagangan eceran berbagai jenis pakan ternak/unggas/ikan yang dilakukan di pinggir jalan umum (kaki lima), serambi muka (emper) toko atau tempat tetap di pasar yang dapat dipindah-pindah atau didorong (los pasar), seperti ransum pakan ternak/unggas/ikan, konsentrat pakan ternak/unggas/ikan, tepung tulang, tepung darah dan tepung kerang.","47828",,,,,,,,,,,"PERDAGANGAN ECERAN KAKI LIMA DAN LOS PASAR PAKAN TERNAK, PAKAN UNGGAS DAN PAKAN IKAN",
+"138","G","Perdagangan","PERDAGANGAN ECERAN KAKI LIMA DAN LOS PASAR KOMODITI MAKANAN DAN MINUMAN YTDL","usaha perdagangan eceran berbagai jenis makanan dan minuman lainnya yang belum tercakup pada kelompok 47821 s.d. 47828 yang dilakukan di pinggir jalan umum (kaki lima), serambi muka (emper) toko atau tempat tetap di pasar yang dapat dipindah-pindah atau didorong (los pasar), seperti asinan buah-buahan dan sayuran, kerupuk dan emping/ceriping","47829",,,,,,"1. Menerapkan standar K3L
+2. Menyampaikan laporan stok distribusi barang kepada pemerintah pusat
+3. Memiliki atau menguasai tempat usaha dengan alamat yang benar, tetap, dan jelas",,,,,"PERDAGANGAN ECERAN KAKI LIMA DAN LOS PASAR KOMODITI MAKANAN DAN MINUMAN YTDL",
+"139","G","Perdagangan","PERDAGANGAN ECERAN KAKI LIMA DAN LOS PASAR PUPUK DAN PEMBERANTAS HAMA","usaha perdagangan eceran berbagai macam pupuk dan pemberantas hama yang dilakukan di pinggir jalan umum (kaki lima), serambi muka (emper) toko atau tempat tetap di pasar yang dapat dipindah-pindah atau didorong (los pasar), seperti pupuk buatan tunggal (urea, ZA, TSP, DSP), pupuk buatan majemuk dan campuran (mono amonium fosfat, diamonium fosfat, nitrogen fosfat kalium), pupuk alam (pupuk kompos, pupuk dolomit, pupuk kapur), insektisida, fungisida, rodentisida, herbisida, nematisida dan akarisida.","47845",,,,,,"1. Menerapkan standar K3L
+2. Menyampaikan laporan stok distribusi barang kepada pemerintah pusat
+3. Memiliki atau menguasai tempat usaha dengan alamat yang benar, tetap, dan jelas",,,,,"PERDAGANGAN ECERAN KAKI LIMA DAN LOS PASAR PUPUK DAN PEMBERANTAS HAMA",
+"83","A","PERTANIAN, KEHUTANAN DAN PERIKANAN","NELAYAN LAUT","kegiatan penangkapan pisces/ikan bersirip dengan alat penangkapan ikan","03111",,,"1. Surat Izin Usaha Perikanan;
+2. Buku Kapal Perikanan;
+3. Menyampaikan informasi:
+    a. darah penangkapan ikan;
+    b. alat penangkapan ikan
+    c. pelabuhan pangkalan
+    d. ukuran kapal; dan
+    e. negara tujuan, bagi yang akan beroperasi di laut lepas dan akan mendaratkan hasil tangkapan di negara lain yang merupakan negara anggota RFMO pada wilayah RFMO yang sama.
+4. Membayar biaya PNBP atau retribusi daerah",,,"1. Melaporkan hasil tangkapan ikan dengan mengisi Logbook penangkapan ikan kepada Pelabuhan pangkalan;
+2. Mengaktifkan transmiter sistem pemantauan kapal perikanan, bagi kapal berukuran diatas 5 GT dan beroprasi diatas 12 Mil Laut;
+3. Memiliki sertifikat cara penanganan ikan yang baik
+4. Memperkerjakan awak kapal perikanan yang wajib dilengkapin dengan Perjanjian Kerja Laut (PKL) dan harus memiliki dokumen/sertifikat kompetensi jabatannya, yaitu:
+a. Buku Pelaut Awak Kapal Perikanan.
+b. Sertifikat Ahli Nautika Kapan Perikanan (ANKAPIN)
+c. Sertifikat AHli Teknika Kapal Perikanan (ATKAPIN)
+d. Sertifikat BST-F
+e. Sertifikat Keterampilan Penanganan Ikan;
+f. Sertifikat keterampilan pengoprerasian alat penangkapan ikan;
+g. Sertifikat rating awak kapal perikanan
+h. Sertifikat Perawatan mesin kapal perikanan; dan
+i. Sertifikat refrigasi penyimpanan ikan
+5. Memiliki persetujuan berlayar
+6. Membuat berita acara alih muatan/Transhipment Declaration setiap melakukan Alih Muatan
+7. Membayar biaya penempatan pemantau di atas, kapal regional ke RFMOs, untuk kapal penangkapan ikan, yang melakukan alih muatan/transhipment di laut lepas.",,,,,"PENANGKAPAN PISCES/IKAN BERSIRIP DI LAUT",
+"84","A","PERTANIAN, KEHUTANAN DAN PERIKANAN","BUDIDAYA IKAN BERSIRIP LAUT","usaha atau kegiatan pemeliharaan dan pembesaran serta pemanenan pisces/ikan bersirip di laut, muara sungai, laguna, tempat lain yang dipengaruhi pasang surut dan fasilitas buatan lainnya","03211",,,"Rencana Usaha yang meliputi:
+1. Rencana kegiatan usaha
+2. Rencana tahapan kegiatan
+3. Rencana teknologi yang digunakan
+4. Sarana usaha yang dimiliki
+5. Rencana pengadaan sarana usaha
+6. Rencana volume produksi setiap tahapan kegiatan; dan
+7. Rencana pembiayaan",,"-sertifikat cara budidaya ikan yang baik: menteri/kepala badan","1. Laporan Kegiatan Usaha (LKU); dan
+2. Penerapan Cara Budidaya Ikan yang Baik
+3. Memiliki sertifikat cara budidaya ikan yang baik.",,,,,"PEMBESARAN PISCES/ IKAN BERSIRIP LAUT",
+"85","A","PERTANIAN, KEHUTANAN DAN PERIKANAN","PEMBENIHAN IKAN LAUT","usaha pembenihan (produksi induk, telur, larva sampai dengan benih siap tebar)","03212",,,"Rencana Usaha yang meliputi:
+1. Rencana kegiatan usaha
+2. Rencana tahapan kegiatan
+3. Rencana teknologi yang digunakan
+4. Sarana usaha yang dimiliki
+5. Rencana pengadaan sarana usaha
+6. Rencana volume produksi setiap tahapan kegiatan; dan
+7. Rencana pembiayaan",,"-sertifikat cara pembenihan ikan yang baik: menteri/kepala badan","1. Laporan Kegiatan Usaha (LKU); dan
+2. Penerapan Cara Budidaya Ikan yang Baik
+3. Memiliki sertifikat cara budidaya ikan yang baik.",,,,,"PEMBENIHAN IKAN LAUT",
+"86","A","PERTANIAN, KEHUTANAN DAN PERIKANAN","BUDIDAYA IKAN HIAS AIR LAUT","mencakup usaha atau kegiatan pembenihan, pemeliharaan, dan pembesaran serta pemanenan ikan hias air laut dengan menggunakan lahan perairan dan fasilitas buatan lainnya","03213",,,"Rencana Usaha yang meliputi:
+1. Rencana kegiatan usaha
+2. Rencana tahapan kegiatan
+3. Rencana teknologi yang digunakan
+4. Sarana usaha yang dimiliki
+5. Rencana pengadaan sarana usaha
+6. Rencana volume produksi setiap tahapan kegiatan; dan
+7. Rencana pembiayaan",,"-sertifikat cara budidaya ikan yang baik: menteri/kepala badan","1. Laporan Kegiatan Usaha (LKU); dan
+2. Penerapan Cara Budidaya Ikan yang Baik
+3. Memiliki sertifikat cara budidaya ikan yang baik.",,,,,"BUDIDAYA IKAN HIAS AIR LAUT",
+"87","A","PERTANIAN, KEHUTANAN DAN PERIKANAN","BUDIDAYA IKAN AIR TAWAR DI KERAMBA JARING APUNG","usaha atau kegiatan pemeliharaan dan pembesaran serta pemanenan ikan bersirip, mollusca, crustacea, katak dan biota air tawar lainnya seperti buaya, labi-labi, kura-kura, sidat, patin, ikan mas, nila, gurame, lele, lobster air tawar, dan udang galah di kolam tanah/kolam semen/kolam terpal. Termasuk pembesaran ikan tawar di bak, tong atau drum.","03221",,,,,"-sertifikat cara budidaya ikan yang baik: menteri/kepala badan",,,,,,"PEMBESARAN IKAN AIR TAWAR DI KOLAM",
+"88","A","PERTANIAN, KEHUTANAN DAN PERIKANAN","BUDIDAYA IKAN AIR TAWAR DI KOLAM","usaha pembesaran ikan bersirip, mollusca, crustacea, dan biota air tawar lainnya di karamba jaring apung dengan menggunakan lahan, perairan dan fasilitas buatan lainnya. Contohnya nila, patin, ikan mas, bandeng, dan lainnya.","03222",,,"Rencana Usaha yang meliputi:
+1. Rencana kegiatan usaha
+2. Rencana tahapan kegiatan
+3. Rencana teknologi yang digunakan
+4. Sarana usaha yang dimiliki
+5. Rencana pengadaan sarana usaha
+6. Rencana volume produksi setiap tahapan kegiatan; dan
+7. Rencana pembiayaan",,"-sertifikat cara budidaya ikan yang baik: menteri/kepala badan","1. Laporan Kegiatan Usaha (LKU); dan
+2. Memiliki sertifikat cara budidaya ikan yang baik.",,,,,"PEMBESARAN IKAN AIR TAWAR DI KARAMBA JARING APUNG",
+"89","A","PERTANIAN, KEHUTANAN DAN PERIKANAN","BUDIDAYA IKAN AIR TAWAR DI KARAMBA","usaha pembesaran ikan bersirip, crustacea, mollusca, dan pembesaran biota air tawar lainnya di karamba dengan menggunakan lahan, perairan dan fasilitas buatan lainnya. Contohnya nila, patin, ikan mas.","03223",,,"Rencana Usaha yang meliputi:
+1. Rencana kegiatan usaha
+2. Rencana tahapan kegiatan
+3. Rencana teknologi yang digunakan
+4. Sarana usaha yang dimiliki
+5. Rencana pengadaan sarana usaha
+6. Rencana volume produksi setiap tahapan kegiatan; dan
+7. Rencana pembiayaan",,"-sertifikat cara budidaya ikan yang baik: menteri/kepala badan","1. Laporan Kegiatan Usaha (LKU); dan
+2. Memiliki sertifikat cara budidaya ikan yang baik.",,,,,"PEMBESARAN IKAN AIR TAWAR DI KARAMBA",
+"90","A","PERTANIAN, KEHUTANAN DAN PERIKANAN","BUDIDAYA IKAN HIAS AIR TAWAR","usaha pembenihan, pemeliharaan, pembesaran dan pemanenan ikan hias air tawar dengan menggunakan lahan, perairan dan fasilitas buatan lainnya","03225",,,"Rencana Usaha yang meliputi:
+1. Rencana kegiatan usaha
+2. Rencana tahapan kegiatan
+3. Rencana teknologi yang digunakan
+4. Sarana usaha yang dimiliki
+5. Rencana pengadaan sarana usaha
+6. Rencana volume produksi setiap tahapan kegiatan; dan
+7. Rencana pembiayaan",,"-sertifikat cara budidaya ikan yang baik: menteri/kepala badan","1. Laporan Kegiatan Usaha (LKU); dan
+2. Memiliki sertifikat cara budidaya ikan yang baik.",,,,,"BUDIDAYA IKAN HIAS AIR TAWAR",
+"91","A","PERTANIAN, KEHUTANAN DAN PERIKANAN","PEMBENIHAN IKAN AIR TAWAR","usaha atau kegiatan pembenihan (produksi induk, telur, larva sampai dengan benih siap tebar),","03226",,,"Rencana Usaha yang meliputi:
+1. Rencana kegiatan usaha
+2. Rencana tahapan kegiatan
+3. Rencana teknologi yang digunakan
+4. Sarana usaha yang dimiliki
+5. Rencana pengadaan sarana usaha
+6. Rencana volume produksi setiap tahapan kegiatan; dan
+7. Rencana pembiayaan",,"-sertifikat cara pembenihan ikan yang baik: menteri/kepala badan","1. Laporan Kegiatan Usaha (LKU); dan
+2. Memiliki sertifikat cara budidaya ikan yang baik.",,,,,"PEMBENIHAN IKAN AIR TAWAR",
+"92","A","PERTANIAN, KEHUTANAN DAN PERIKANAN","BUDIDAYA IKAN AIR TAWAR DI MEDIA LAINNYA","usaha atau kegiatan budidaya biota air tawar di media lainnya, seperti bekas galian tambang dan pasir, saluran irigasi (sariban) dan lainnya.","03229",,,"Rencana Usaha yang meliputi:
+1. Rencana kegiatan usaha
+2. Rencana tahapan kegiatan
+3. Rencana teknologi yang digunakan
+4. Sarana usaha yang dimiliki
+5. Rencana pengadaan sarana usaha
+6. Rencana volume produksi setiap tahapan kegiatan; dan
+7. Rencana pembiayaan",,"-sertifikat cara budidaya ikan yang baik: menteri/kepala badan","1. Laporan Kegiatan Usaha (LKU); dan
+2. Memiliki sertifikat cara budidaya ikan yang baik.",,,,,"BUDIDAYA IKAN AIR TAWAR DI MEDIA LAINNYA",
+"93","A","PERTANIAN, KEHUTANAN DAN PERIKANAN","JASA SARANA PRODUKSI BUDIDAYA IKAN LAUT","usaha atau kegiatan yang secara langsung berhubungan dengan usaha penyiapan sarana budidaya ikan yang dilakukan atas dasar balas jasa (fee) atau kontrak, seperti jasa pengikatan bibit rumput laut, pembuatan jaring, pelampung, pakan/alami, karamba dan jaring apung dan sebagainya.","03231",,,,,"-sertifikat cara budidaya ikan yang baik: menteri/kepala badan","1. Laporan Kegiatan Usaha (LKU); dan
+2. Penetapan cara budidaya ikan yang baik.",,,,,"JASA SARANA PRODUKSI BUDIDAYA IKAN LAUT",
+"94","A","PERTANIAN, KEHUTANAN DAN PERIKANAN","JASA SARANA PRODUKSI BUDIDAYA IKAN AIR TAWAR","usaha atau kegiatan yang secara langsung berhubungan dengan usaha penyiapan sarana budidaya ikan air tawar yang dilakukan atas dasar balas jasa (fee) atau kontrak, seperti jasa penyediaan terpal, jaring, pakan, probiotik, vaksin, kapur, pupuk, pengolahan lahan, pembuatan kolam, karamba jaring apung, jasa penampungan hasil budidaya, dan sebagainya.","03241",,,,,"-sertifikat cara budidaya ikan yang baik: menteri/kepala badan",,,,,,"JASA SARANA PRODUKSI BUDIDAYA IKAN AIR TAWAR",
+"95","A","PERTANIAN, KEHUTANAN DAN PERIKANAN","PEMBESARAN PISCES/IKAN BERSIRIP AIR PAYAU","usaha atau kegiatan pembesaran pisces/ikan bersirip air payau (ikan bandeng, patin, nila, ikan mas dan kakap putih dan kerapu), di air payau dengan menggunakan lahan, perairan dan fasilitas buatan lainnya","03251",,,"Rencana Usaha yang meliputi:
+1. Rencana kegiatan usaha
+2. Rencana tahapan kegiatan
+3. Rencana teknologi yang digunakan
+4. Sarana usaha yang dimiliki
+5. Rencana pengadaan sarana usaha
+6. Rencana volume produksi setiap tahapan kegiatan; dan
+7. Rencana pembiayaan",,"-sertifikat cara budidaya ikan yang baik: menteri/kepala badan","1. Laporan Kegiatan Usaha (LKU); dan
+2. Memiliki sertifikat cara budidaya ikan yang baik.",,,,,"PEMBESARAN PISCES/IKAN BERSIRIP AIR PAYAU",
+"96","A","PERTANIAN, KEHUTANAN DAN PERIKANAN","PEMBENIHAN IKAN AIR PAYAU","usaha atau kegiatan pembenihan (produksi induk, telur, larva sampai dengan benih siap tebar), ikan air payau (bandeng dan kakap putih), udang galah, udang windu, udang putih dan biota air payau lainnya (kepiting dan rumput laut/Gracilaria) di air payau dengan menggunakan lahan, perairan dan fasilitas buatan lainnya.","03252",,,"Rencana Usaha yang meliputi:
+1. Rencana kegiatan usaha
+2. Rencana tahapan kegiatan
+3. Rencana teknologi yang digunakan
+4. Sarana usaha yang dimiliki
+5. Rencana pengadaan sarana usaha
+6. Rencana volume produksi setiap tahapan kegiatan; dan
+7. Rencana pembiayaan",,"-sertifikat cara pembenihan ikan yang baik: menteri/kepala badan","1. Laporan Kegiatan Usaha (LKU); dan
+2. Memiliki sertifikat cara budidaya ikan yang baik.",,,,,"PEMBENIHAN IKAN AIR PAYAU",
+"97","C","Industri","Pengasinan Buah-buahan Dan Sayuran","usaha pengawetan buah-buahan dan sayuran dengan proses pengasinan, baik dalam bentuk kemasan ataupun tidak, seperti asinan kedondong, asinan wortel.","10311",,,,,,,,,,,"INDUSTRI PENGASINAN BUAH-BUAHAN DAN SAYURAN",
+"98","C","Industri","Tempe Kedelai","usaha pembuatan tempe dari kedelai","10391",,,,,,"Menerapkan hygiene dan sanitasi",,,,,"INDUSTRI TEMPE KEDELAI",
+"99","C","Industri","Tahu Kedelai","usaha pembuatan tahu dari kedelai","10392",,,,,,"Menerapkan hygiene dan sanitasi",,,,,"INDUSTRI TAHU KEDELAI",
+"100","C","Industri","INDUSTRI PRODUK MASAK LAINNYA","usaha pembuatan petis, saus tiram, terasi, khitin/khitosan, atau yang sejenisnya, dengan bahan baku utamanya ikan dan udang ataupun bagian-bagiannya, industri madu dan karamel buatan, industri ekstraksi dan jus dari daging dan ikan, industri konsentrat buatan/pembuatan macam-macam makanan yang belum tercakup dalam golongan manapun, seperti cincau, gist, baking powder, essence dan cuka makan","10079",,,,,,,,,,,"INDUSTRI PRODUK MASAK LAINNYA",
+"101","E","TREATMENT AIR, TREATMENT AIR LIMBAH, TREATMENT DAN PEMULIHAN MATERIAL SAMPAH, DAN AKTIVITAS REMEDIASI","PRODUKSI KOMPOS SAMPAH ORGANIK","usaha produksi kompos dari sampah organik dan abu tanaman (pupuk alam organik).","38212",,,,,,,,,,,"PRODUKSI KOMPOS SAMPAH ORGANIK",
+"102","G","Perdagangan","PERDAGANGAN BESAR DAN ECERAN; REPARASI DAN PERAWATAN MOBIL DAN SEPEDA MOTOR","usaha perdagangan eceran khusus mesin pertanian dan perlengkapannya, seperti traktor, mesin bajak, mesin pemupuk, mesin semai, mesin penanam, mesin penugal, mesin potong rumput, mesin penyemprot, mesin pengupas, mesin perontok, rice milling unit, mesin perah susu, serta komponen dan suku cadang mesin pertanian.","47791",,,,,,,,,,,"PERDAGANGAN ECERAN MESIN PERTANIAN DAN PERLENGKAPANNYA",
+"103","G","Perdagangan","PERDAGANGAN ECERAN ALAT-ALAT PERTANIAN","usaha perdagangan eceran khusus alat-alat pertanian, seperti cangkul, bajak, sabit, linggis, alat perontok padi bukan mesin.","47796",,,,,,,,,,,"PERDAGANGAN ECERAN ALAT-ALAT PERTANIAN",
+"104","G","Perdagangan","PERDAGANGAN ECERAN PADI DAN PALAWIJA","usaha perdagangan eceran khusus padi dan palawija, di dalam bangunan seperti gabah, jagung, ubi jalar, ubi kayu, talas, kacang kedelai, kacang tanah, kacang hitam dan kacang polong.","47211",,,,,,"1. Menerapkan standar K3L
+2. Menyampaikan laporan stok distribusi barang kepada pemerintah pusat
+3. Memiliki atau menguasai tempat usaha dengan alamat yang benar, tetap, dan jelas",,,,,"PERDAGANGAN ECERAN PADI DAN PALAWIJA",
+"105","G","Perdagangan","PERDAGANGAN ECERAN BUAH-BUAHAN","usaha perdagangan eceran khusus buah-buahan di dalam bangunan, seperti apel, anggur, alpokat, belimbing, duku, durian, jambu, jeruk, mangga, manggis, nanas, pisang, pepaya, rambutan, sawo, salak dan semangka.","47212",,,,,,"1. Menerapkan standar K3L
+2. Menyampaikan laporan stok distribusi barang kepada pemerintah pusat
+3. Memiliki atau menguasai tempat usaha dengan alamat yang benar, tetap, dan jelas",,,,,"PERDAGANGAN ECERAN BUAH-BUAHAN",
+"106","G","Perdagangan","PERDAGANGAN ECERAN SAYURAN","usaha perdagangan eceran khusus sayuran di dalam bangunan, seperti bawang merah, bawang putih, kentang, wortel, terong, buncis, mentimun, labu siam, kacang panjang dan kacang merah","47213",,,,,,"1. Menerapkan standar K3L
+2. Menyampaikan laporan stok distribusi barang kepada pemerintah pusat
+3. Memiliki atau menguasai tempat usaha dengan alamat yang benar, tetap, dan jelas",,,,,"PERDAGANGAN ECERAN SAYURAN",
+"107","G","Perdagangan","PERDAGANGAN ECERAN HASIL PETERNAKAN","usaha perdagangan eceran khusus hasil peternakan di dalam bangunan, seperti susu dan telur, termasuk pula daging ternak dan unggas.","47214",,,,,,"1. Menerapkan standar K3L
+2. Menyampaikan laporan stok distribusi barang kepada pemerintah pusat
+3. Memiliki atau menguasai tempat usaha dengan alamat yang benar, tetap, dan jelas",,,,,"PERDAGANGAN ECERAN HASIL PETERNAKAN",
+"108","G","Perdagangan","PERDAGANGAN ECERAN HASIL PERIKANAN","usaha perdagangan eceran khusus hasil perikanan di dalam bangunan, seperti udang segar, ikan segar, cumi-cumi segar, nener (benih bandeng), benur (benih udang), benih ikan, dan rumput laut.","47215",,,,,,"1. Memiliki Sertifikat Kelayakan Pengolahan
+
+2. Memiliki Sertifikat Penerapan Program Manajemen Mutu Terpadu / Hazard Analysis Critical Control Point  sepanjang dipersyaratkan di negara tujuan ekspor
+
+3. Laporan Kegiatan Usaha",,,,,"PERDAGANGAN ECERAN HASIL PERIKANAN",
+"109","G","Perdagangan","PERDAGANGAN ECERAN HASIL PERTANIAN LAINNYA","usaha perdagangan eceran lada, pala, kunyit, kencur, temulawak, lengkuas dan madu","47219",,,,,,,,,,,"PERDAGANGAN ECERAN HASIL PERTANIAN LAINNYA",
+"110","G","Perdagangan","PERDAGANGAN ECERAN MINUMAN TIDAK BERALKOHOL","usaha perdagangan eceran khusus minuman tidak beralkohol di dalam bangunan yang tidak langsung diminum di tempat, seperti minuman ringan (limun, air soda, markisa, teh botol, air mineral dan beras kencur). Termasuk perdagangan eceran minuman kopi.","47222",,,,,,"1. Menerapkan standar K3L
+2. Menyampaikan laporan stok distribusi barang kepada pemerintah pusat
+3. Memiliki atau menguasai tempat usaha dengan alamat yang benar, tetap, dan jelas",,,,,"PERDAGANGAN ECERAN MINUMAN TIDAK BERALKOHOL",
+"111","G","Perdagangan","PERDAGANGAN ECERAN BERAS","usaha perdagangan eceran khusus berbagai jenis beras di dalam bangunan, seperti beras cianjur, beras cisadane, beras saigon dan beras ketan.","47241",,,,,,"1. Menerapkan standar K3L
+2. Menyampaikan laporan stok distribusi barang kepada pemerintah pusat
+3. Memiliki atau menguasai tempat usaha dengan alamat yang benar, tetap, dan jelas",,,,,"PERDAGANGAN ECERAN BERAS",
+"112","G","Perdagangan","PERDAGANGAN ECERAN ROTI, KUE KERING, SERTA KUE BASAH DAN SEJENISNYA","usaha perdagangan eceran khusus berbagai jenis roti, kue kering dan kue basah di dalam bangunan, seperti roti manis, roti tawar, bolu, cake/tart, biskuit, wafer, kue semprong dan cookies.","47242",,,,,,"1. Menerapkan standar K3L
+2. Menyampaikan laporan kegiatan usaha kepada pemerintah pusat
+3. Menyampaikan laporan stok distribusi barang kepada pemerintah pusat setiap bulan, paling lambat tanggal 15 (lima belas) bulan berjalan;
+4. Memiliki tempat usaha dengan alamat yang benar, tetap dan jelas.",,,,,"PERDAGANGAN ECERAN ROTI, KUE KERING, SERTA KUE BASAH DAN SEJENISNYA",
+"113","G","Perdagangan","PERDAGANGAN ECERAN KOPI, GULA PASIR DAN GULA MERAH","usaha perdagangan eceran khusus kopi,gula pasir atau gula merah di dalam bangunan.","47243",,,,,,"1. Menerapkan standar K3L
+2. Menyampaikan laporan stok distribusi barang kepada pemerintah pusat
+3. Memiliki atau menguasai tempat usaha dengan alamat yang benar, tetap, dan jelas",,,,,"PERDAGANGAN ECERAN KOPI, GULA PASIR DAN GULA MERAH",
+"114","G","Perdagangan","PERDAGANGAN ECERAN TAHU, TEMPE, TAUCO DAN ONCOM","usaha perdagangan eceran khusus tahu, tempe, tauco dan oncom di dalam bangunan.","47244",,,,,,"1. Menerapkan standar K3L
+2. Menyampaikan laporan stok distribusi barang kepada pemerintah pusat
+3. Memiliki atau menguasai tempat usaha dengan alamat yang benar, tetap, dan jelas",,,,,"PERDAGANGAN ECERAN TAHU, TEMPE, TAUCO DAN ONCOM",
+"115","G","Perdagangan","PERDAGANGAN ECERAN DAGING DAN IKAN OLAHAN","usaha perdagangan eceran khusus berbagai jenis produk daging olahan dan ikan, udang, kerang yang diasinkan atau dikeringkan di dalam bangunan, seperti sosis, bakso, abon, ikan teri, cucut, selar, kerapu, udang, rebon, petek, gabus, sepat, cumi-cumi, kepah, remis, dan kerang.","47245",,,"-",,,"1. Memiliki Sertifikat Kelayakan Pengolahan
+2. Laporan Kegiatan Usaha
+
+1. Menerapkan standar K3L
+2. Menyampaikan laporan stok distribusi barang kepada pemerintah pusat
+3. Memiliki atau menguasai tempat usaha dengan alamat yang benar, tetap, dan jelas",,,,,"PERDAGANGAN ECERAN DAGING DAN IKAN OLAHAN",
+"116","G","Perdagangan","PERDAGANGAN ECERAN MAKANAN LAINNYA","usaha perdagangan eceran khusus komoditi makanan hasil industri yang belum tercakup dalam kelompok 47241 s.d 47245 di dalam bangunan seperti asinan buah-buahan dan sayuran, buahbuahan dan sayuran yang diawetkan, kerupuk dan emping/ceriping.","47249",,,,,,"1. Menerapkan standar K3L
+2. Menyampaikan laporan stok distribusi barang kepada pemerintah pusat
+3. Memiliki atau menguasai tempat usaha dengan alamat yang benar, tetap, dan jelas",,,,,"PERDAGANGAN ECERAN MAKANAN LAINNYA",
+"117","G","Perdagangan","PERDAGANGAN ECERAN HEWAN PIARAAN (PET ANIMALS)","usaha perdagangan eceran hewan piaraan, seperti kucing, anjing, ular, kelinci, biawak, dan lain-lain, misalnya pet shop.","47751",,,,,,,,,,,"PERDAGANGAN ECERAN HEWAN PIARAAN (PET ANIMALS)",
+"118","G","Perdagangan","PERDAGANGAN ECERAN HEWAN TERNAK","usaha perdagangan eceran hewan ternak, seperti sapi, kambing, dan unggas.","47752",,,,,,"1. Menerapkan standar K3L
+2. Menyampaikan laporan stok distribusi barang kepada pemerintah pusat
+3. Memiliki atau menguasai tempat usaha dengan alamat yang benar, tetap, dan jelas",,,,,"PERDAGANGAN ECERAN HEWAN TERNAK",
+"119","G","Perdagangan","PERDAGANGAN ECERAN IKAN HIAS","usaha perdagangan eceran benih ikan hias dan ikan hias.","47753",,,"-",,,"1. Menerapkan standar. utu fisik, penanganan ikan hias, sanitasi dan higenis; dan
+2. Laporan kegiatan usaha",,,,,"PERDAGANGAN ECERAN IKAN HIAS",
+"120","G","Perdagangan","PERDAGANGAN ECERAN PAKAN TERNAK/UNGGAS/IKAN DAN HEWAN PIARAAN","usaha perdagangan eceran khusus pakan ternak/unggas/ikan dan makanan hewan piaraan di dalam bangunan, seperti ransum pakan ternak/unggas/ikan, konsentrat pakan ternak/unggas/ikan, tepung tulang, tepung darah dan tepung kerang","47754",,,"-",,,"1. Menerapkan prinsip penyimpanan dan distribusi pakan ikan; dan
+2. Laporan Kegiatan Usaha
+
+1. Menerapkan standar K3L
+2. Menyampaikan laporan stok distribusi barang kepada pemerintah pusat
+3. Memiliki atau menguasai tempat usaha dengan alamat yang benar, tetap, dan jelas",,,,,"PERDAGANGAN ECERAN PAKAN TERNAK/UNGGAS/IKAN DAN HEWAN PIARAAN",
+"121","G","Perdagangan","PERDAGANGAN ECERAN BUNGA POTONG/FLORIST","usaha perdagangan eceran bunga potong/florist","47761",,,,,,"1. Menerapkan standar K3L
+2. Menyampaikan laporan stok distribusi barang kepada pemerintah pusat
+3. Memiliki atau menguasai tempat usaha dengan alamat yang benar, tetap, dan jelas",,,,,"PERDAGANGAN ECERAN BUNGA POTONG/FLORIST",
+"122","G","Perdagangan","PERDAGANGAN ECERAN TANAMAN DAN BIBIT TANAMAN","usaha perdagangan eceran khusus tanaman dan biji benih/bibit tanaman. Termasuk perdagangan eceran tanaman obat dan tanaman hias, seperti anggrek, mawar, melati, sedap malam dan bibit tanaman hias/obat.","47762",,,,,,"1. Menerapkan standar K3L
+2. Menyampaikan laporan stok distribusi barang kepada pemerintah pusat
+3. Memiliki atau menguasai tempat usaha dengan alamat yang benar, tetap, dan jelas",,,,,"PERDAGANGAN ECERAN TANAMAN DAN BIBIT TANAMAN",
+"123","G","Perdagangan","PERDAGANGAN ECERAN PUPUK DAN PEMBERANTAS HAMA","usaha perdagangan eceran khusus berbagai macam pupuk dan pemberantas hama, seperti pupuk buatan tunggal (urea, ZA, TSP, DSP), pupuk buatan majemuk dan campuran (mono amonium fosfat, diamonium fosfat, nitrogen fosfat kalium), pupuk alam (pupuk kompos, pupuk dolomit, pupuk kapur), insektisida, fungisida, rodentisida, herbisida, nematisida dan akarisida.","47763",,,,,,"1. Menerapkan standar K3L
+2. Menyampaikan laporan stok distribusi barang kepada pemerintah pusat
+3. Memiliki atau menguasai tempat usaha dengan alamat yang benar, tetap, dan jelas",,,,,"PERDAGANGAN ECERAN PUPUK DAN PEMBERANTAS HAMA",
+"124","G","Perdagangan","PERDAGANGAN ECERAN PERLENGKAPAN DAN MEDIA TANAMAN HIAS","usaha perdagangan eceran perlengkapan tanaman hias, seperti pot, media tanam, dan lainnya.","47764",,,,,,"1. Menerapkan standar K3L
+2. Menyampaikan laporan stok distribusi barang kepada pemerintah pusat
+3. Memiliki atau menguasai tempat usaha dengan alamat yang benar, tetap, dan jelas",,,,,"PERDAGANGAN ECERAN PERLENGKAPAN DAN MEDIA TANAMAN HIAS",
+"125","G","Perdagangan","PERDAGANGAN ECERAN KAKI LIMA DAN LOS PASAR KOMODITI PADI DAN PALAWIJA","usaha perdagangan eceran padi dan palawija, yang dilakukan di pinggir jalan umum (kaki lima), serambi muka (emper) took atau tempat tetap di pasar yang dapat dipindah-pindah atau didorong (los pasar), seperti gabah, jagung, ubi jalar, ubi kayu, talas, kacang kedelai, kacang tanah, kacang hitam dan kacang polong.","47811",,,,,,"1. Menerapkan standar K3L
+2. Menyampaikan laporan stok distribusi barang kepada pemerintah pusat
+3. Memiliki atau menguasai tempat usaha dengan alamat yang benar, tetap, dan jelas",,,,,"PERDAGANGAN ECERAN KAKI LIMA DAN LOS PASAR KOMODITI PADI DAN PALAWIJA",
+"126","G","Perdagangan","PERDAGANGAN ECERAN KAKI LIMA DAN LOS PASAR KOMODITI BUAHBUAHAN","usaha perdagangan eceran buah-buahan yang dilakukan di pinggir jalan umum (kaki lima), serambi muka (emper) toko atau tempat tetap di pasar yang dapat dipindah-pindah atau didorong (los pasar), seperti apel, anggur, alpokat, belimbing, duku, durian, mangga dan lain-lain.","47812",,,,,,"1. Menerapkan standar K3L
+2. Menyampaikan laporan stok distribusi barang kepada pemerintah pusat
+3. Memiliki atau menguasai tempat usaha dengan alamat yang benar, tetap, dan jelas",,,,,"PERDAGANGAN ECERAN KAKI LIMA DAN LOS PASAR KOMODITI BUAHBUAHAN",
+"127","G","Perdagangan","PERDAGANGAN ECERAN KAKI LIMA DAN LOS PASAR KOMODITI SAYUR-SAYURAN","usaha perdagangan eceran sayur-sayuran yang dilakukan di pinggir jalan umum (kaki lima), serambi muka (emper) toko atau tempat tetap di pasar yang dapat dipindah-pindah atau didorong (los pasar), seperti bawang merah, bawang putih, kentang, wortel, terong, buncis, mentimun, labu siam, kacang panjang dan kacang merah.","47813",,,,,,"1. Menerapkan standar K3L
+2. Menyampaikan laporan stok distribusi barang kepada pemerintah pusat
+3. Memiliki atau menguasai tempat usaha dengan alamat yang benar, tetap, dan jelas",,,,,"PERDAGANGAN ECERAN KAKI LIMA DAN LOS PASAR KOMODITI SAYUR-SAYURAN",
+"128","G","Perdagangan","PERDAGANGAN ECERAN KAKI LIMA DAN LOS PASAR KOMODITI HASIL PETERNAKAN","usaha perdagangan eceran hasil peternakan yang dilakukan di pinggir jalan umum (kaki lima), serambi muka (emper) toko atau tempat tetap di pasar yang dapat dipindah-pindah atau didorong (los pasar), seperti susu dan telur, daging ternak dan unggas.","47814",,,,,,"1. Menerapkan standar K3L
+2. Menyampaikan laporan stok distribusi barang kepada pemerintah pusat
+3. Memiliki atau menguasai tempat usaha dengan alamat yang benar, tetap, dan jelas",,,,,"PERDAGANGAN ECERAN KAKI LIMA DAN LOS PASAR KOMODITI HASIL PETERNAKAN",
+"129","G","Perdagangan","PERDAGANGAN ECERAN KAKI LIMA DAN LOS PASAR KOMODITI HASIL PERIKANAN","usaha perdagangan eceran hasil perikanan yang dilakukan di pinggir jalan umum (kaki lima), serambi muka (emper) toko atau tempat tetap di pasar yang dapat dipindah-pindah atau didorong (los pasar), seperti udang segar, ikan segar, cumi-cumi segar, ikan hias, nener, benur, benih ikan dan rumput laut.","47815",,,,,,,,,,,"PERDAGANGAN ECERAN KAKI LIMA DAN LOS PASAR KOMODITI HASIL PERIKANAN",
+"130","G","Perdagangan","PERDAGANGAN ECERAN KAKI LIMA DAN LOS PASAR KOMODITI TANAMAN HIAS DAN HASIL PERTANIAN LAINNYA","usaha perdagangan eceran tanaman hias dan hasil pertanian lainnya yang belum tercakup dalam kelompok 47811 s.d. 47816 yang dilakukan di pinggir jalan umum (kaki lima), serambi muka (emper) toko atau tempat tetap di pasar yang dapat dipindah-pindah atau didorong (los pasar), seperti anggrek, mawar, melati sedap malam, tanaman hias lainnya dan bibit tanaman hias, bibit buah-buahan dan obat-obatan.","47819",,,,,,"1. Menerapkan standar K3L
+2. Menyampaikan laporan stok distribusi barang kepada pemerintah pusat
+3. Memiliki atau menguasai tempat usaha dengan alamat yang benar, tetap, dan jelas",,,,,"PERDAGANGAN ECERAN KAKI LIMA DAN LOS PASAR KOMODITI TANAMAN HIAS DAN HASIL PERTANIAN LAINNYA",
+"131","G","Perdagangan","PERDAGANGAN ECERAN KAKI LIMA DAN LOS PASAR BERAS","usaha perdagangan eceran berbagai jenis beras yang dilakukan di pinggir jalan umum (kaki lima), serambi muka (emper) toko atau tempat tetap di pasar yang dapat dipindah-pindah atau didorong (los pasar), seperti beras cianjur, beras cisadane, beras saigon, beras ketan dan lain-lain","47821",,,,,,"1. Menerapkan standar K3L
+2. Menyampaikan laporan stok distribusi barang kepada pemerintah pusat
+3. Memiliki atau menguasai tempat usaha dengan alamat yang benar, tetap, dan jelas",,,,,"PERDAGANGAN ECERAN KAKI LIMA DAN LOS PASAR BERAS",
+"132","G","Perdagangan","PERDAGANGAN ECERAN KAKI LIMA DAN LOS PASAR ROTI, KUE KERING, KUE BASAH DAN SEJENISNYA","usaha perdagangan eceran berbagai jenis roti, kue kering dan kue basah yang dilakukan di pinggir jalan umum (kaki lima), serambi muka (emper) toko atau tempat tetap di pasar yang dapat dipindah-pindah atau didorong (los pasar), seperti roti manis, roti tawar, bolu, cake/tart, biskuit, wafer, kue semprong dan cookies.","47822",,,,,,"1. Menerapkan standar K3L
+2. Menyampaikan laporan stok distribusi barang kepada pemerintah pusat
+3. Memiliki atau menguasai tempat usaha dengan alamat yang benar, tetap, dan jelas",,,,,"PERDAGANGAN ECERAN KAKI LIMA DAN LOS PASAR ROTI, KUE KERING, KUE BASAH DAN SEJENISNYA",
+"133","G","Perdagangan","ERDAGANGAN ECERAN KAKI LIMA DAN LOS PASAR KOPI, GULA PASIR, GULA MERAH DAN SEJENISNYA","usaha perdagangan eceran kopi, gula pasir, gula merah dan teh yang dilakukan di pinggir jalan umum (kaki lima), serambi muka (emper) toko atau tempat tetap di pasar yang dapat dipindah-pindah atau didorong (los pasar).","47823",,,,,,"1. Menerapkan standar K3L
+2. Menyampaikan laporan stok distribusi barang kepada pemerintah pusat
+3. Memiliki atau menguasai tempat usaha dengan alamat yang benar, tetap, dan jelas",,,,,"ERDAGANGAN ECERAN KAKI LIMA DAN LOS PASAR KOPI, GULA PASIR, GULA MERAH DAN SEJENISNYA",
+"134","G","Perdagangan","PERDAGANGAN ECERAN KAKI LIMA DAN LOS PASAR TAHU, TEMPE, TAUCO DAN ONCOM","usaha perdagangan eceran tahu, tempe, tauco dan oncom yang dilakukan di pinggir jalan umum (kaki lima), serambi muka (emper) toko atau tempat tetap di pasar yang dapat dipindah-pindah atau didorong (los pasar).","47824",,,,,,"1. Menerapkan standar K3L
+2. Menyampaikan laporan stok distribusi barang kepada pemerintah pusat
+3. Memiliki atau menguasai tempat usaha dengan alamat yang benar, tetap, dan jelas",,,,,"PERDAGANGAN ECERAN KAKI LIMA DAN LOS PASAR TAHU, TEMPE, TAUCO DAN ONCOM",
+"135","G","Perdagangan","PERDAGANGAN ECERAN KAKI LIMA DAN LOS PASAR DAGING OLAHAN DAN IKAN OLAHAN","usaha perdagangan eceran berbagai jenis daging olahan dan ikan olahan yang dilakukan di pinggir jalan umum (kaki lima), serambi muka (emper) toko atau tempat tetap di pasar yang dapat dipindah-pindah atau didorong (los pasar), seperti abon, sosis, bakso, ikan teri, cucut, selar, kerapu dan ikan, udang, kerang yang diasinkan/dikeringkan.","47825",,,,,,,,,,,"PERDAGANGAN ECERAN KAKI LIMA DAN LOS PASAR DAGING OLAHAN DAN IKAN OLAHAN",
+"136","G","Perdagangan","PERDAGANGAN ECERAN KAKI LIMA DAN LOS PASAR MINUMAN","usaha perdagangan eceran berbagai minuman yang tidak langsung diminum di tempat, yang dilakukan di pinggir jalan umum (kaki lima), serambi muka (emper) toko atau tempat tetap di pasar yang dapat dipindah-pindah atau didorong (los pasar), seperti minuman keras (whisky, genever, brandy, gin, arak, rum, sake, tuak), minuman anggur; minuman yang mengandung malt (bir, ale, stout, temulawak) dan minuman ringan (limun, air soda, markisa, teh botol, air mineral dan beras kencur).","47826",,,,,,"1. Menerapkan standar K3L
+2. Menyampaikan laporan stok distribusi barang kepada pemerintah pusat
+3. Memiliki atau menguasai tempat usaha dengan alamat yang benar, tetap, dan jelas",,,,,"PERDAGANGAN ECERAN KAKI LIMA DAN LOS PASAR MINUMAN",

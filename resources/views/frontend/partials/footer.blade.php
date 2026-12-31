@@ -1,0 +1,10 @@
+<footer class="footer bg-dark">
+    <div class="container">
+        <ul class="footer-links">
+            <li><a href="{{ route('home') }}">@lang('labels.frontend.titles.home')</a></li>
+            {{--  <li><a href="{{ route('about') }}">@lang('labels.frontend.titles.about')</a></li>
+            <li><a href="{{ route('contact') }}">@lang('labels.frontend.titles.contact')</a></li>
+            <li><a href="{{ route('legal-mentions') }}">@lang('labels.frontend.titles.legal_mentions')</a></li>  --}}
+        </ul>
+    </div>
+</footer>

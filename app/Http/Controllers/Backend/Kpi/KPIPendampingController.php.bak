@@ -1,0 +1,335 @@
+<?php
+
+namespace App\Http\Controllers\Backend\Kpi;
+
+use Carbon\Carbon;
+use App\Models\Kpi;
+use App\Models\Skpd;
+use App\Models\User;
+use App\Models\PendampingHistori;
+use Illuminate\Http\Request;
+use App\Models\ProfilKasatpel;
+use App\Models\ProfilPendamping;
+use Illuminate\Support\Facades\Validator;
+use App\Http\Resources\PendampingIndexResource;
+use App\Http\Controllers\Backend\BackendController;
+use App\Http\Resources\PendampingInfoResource;
+use App\Repositories\Contracts\ProfilPendampingRepository;
+use App\Utils\RequestSearchQueryOracle as RequestSearchQuery;
+
+
+class KPIPendampingController extends BackendController
+{
+  protected $pendamping;
+
+  private $cc = [ //custom column search
+    'nama_skpd' => 'ref_skpd.nama',
+    'kasatpel' => 'profil_kasatpel.nama'
+  ];
+
+  public function __construct(ProfilPendampingRepository $pendamping)
+  {
+    $this->pendamping = $pendamping;
+  }
+    /**
+     * Display a listing of the resource.
+     *
+     * @return \Illuminate\Http\Response
+     */
+
+    public function search(Request $request, $kasatpel = null)
+    {
+      if ($kasatpel) {
+        $kasatpel = ProfilKasatpel::findBySlug($kasatpel);
+      }
+
+      if ($request->has('column')) {
+        $column = $request->get('column');
+        $search = isset($this->cc[$column]) ? $this->cc[$column] : $column;
+        $request->merge(['column' => $search]);
+      }
+
+      $skpd = optional(auth()->user()->profil)->skpd;
+      $kode_skpd = optional($skpd)->kode;
+      $kode_lama = optional($skpd)->kode_lama;
+
+      if ($request->get('exportData')) {
+        $query = $this->pendamping->query()
+          ->select([
+            'profil_pendamping.id',
+            'profil_pendamping.idphl',
+            'ref_skpd.nama as skpd_nama',
+            'profil_pendamping.nama',
+            'profil_pendamping.alamat',
+            'profil_pendamping.email',
+            'profil_pendamping.ponsel',
+            'profil_kasatpel.nama as kasatpel_nama',
+            'profil_pendamping.created_at as tgl_dibuat',
+            'profil_pendamping.active as profil_aktif'
+          ])
+          ->join('ref_skpd', 'ref_skpd.id', '=', 'profil_pendamping.skpd_id')
+          ->join('profil_kasatpel', 'profil_kasatpel.id', '=', 'profil_pendamping.kasatpel_id');
+
+        if (auth()->user()->isKasatpel()) {
+          $kasatpel_id = optional(auth()->user()->profil)->id;
+          $query = $query->where('profil_pendamping.kasatpel_id', $kasatpel_id);
+        }
+
+        if (auth()->user()->isAdminSkpd() && !auth()->user()->isAdminUmkm()) {
+          $skpd_id = optional(optional(auth()->user()->profil)->skpd)->id;
+          $query = $query->where('profil_pendamping.skpd_id', '=', $skpd_id);
+          if (!empty($kode_lama)) {
+            $kodes = explode(",", $kode_lama);
+            $query = $query->orWhereIn('ref_skpd.kode', $kodes);
+          }
+        }
+
+        if (isset($kasatpel->id)) {
+          $query = $query->where('profil_pendamping.kasatpel_id', $kasatpel->id);
+        }
+
+        if ($request->year) {
+          $query = $query->whereYear('profil_pendamping.created_at', $request->year);
+        }
+
+        $requestSearchQuery = new RequestSearchQuery($request, $query, [
+          'profil_pendamping.nama',
+          'profil_pendamping.idphl',
+          'profil_pendamping.email',
+          'profil_pendamping.ponsel',
+          'profil_pendamping.alamat',
+          'profil_kasatpel.nama',
+          'ref_skpd.nama',
+        ]);
+
+        $mapping = $query->get()->map(function ($row) {
+          return [
+            'nama' => "" . $row->nama . " ",  //add space to make it format as string so not rounded 15 digit limit on excel
+            'idphl' => "" . $row->idphl . " ",
+            'email' => $row->email,
+            'ponsel' => $row->ponsel . " ",
+            'alamat' => $row->alamat,
+            'skpd_nama' => $row->skpd_nama,
+            'kasatpel_nama' => $row->kasatpel_nama,
+            'tgl_dibuat' => $row->tgl_dibuat,
+            'profil_aktif' => $row->profil_aktif ? 'ya' : 'tidak',
+          ];
+        });
+
+        return $requestSearchQuery->fastExport(
+          $mapping,
+          'pendamping_pkt'
+        );
+      }
+
+      $query = $this->pendamping->select([
+        'profil_pendamping.id',
+        'profil_pendamping.idphl',
+        'profil_pendamping.skpd_id',
+        'profil_pendamping.kasatpel_id',
+        'profil_pendamping.nama',
+        'profil_pendamping.email',
+        'profil_pendamping.ponsel',
+        'profil_pendamping.created_at',
+        'profil_pendamping.kuota_peserta',
+        'profil_pendamping.active'
+      ])
+        ->join('ref_skpd', 'ref_skpd.id', '=', 'profil_pendamping.skpd_id')
+        ->join('profil_kasatpel', 'profil_kasatpel.id', '=', 'profil_pendamping.kasatpel_id');
+
+      if (auth()->user()->isKasatpel()) {
+        $kasatpel_id = optional(auth()->user()->profil)->id;
+        $request->merge(['req_kasatpel_id' => $kasatpel_id]);
+        $query = $query->where('profil_pendamping.kasatpel_id', $kasatpel_id);
+      }
+
+      if (auth()->user()->isAdminSkpd() && !auth()->user()->isAdminUmkm()) {
+        $skpd_id = optional(optional(auth()->user()->profil)->skpd)->id;
+        $request->merge(['req_skpd_id' => $skpd_id]);
+
+        // cek kode lama
+        if ($kode_lama) {
+          $skpd_ids = $this->mappingSkpd($kode_skpd);
+          $request->merge(['req_skpd_ids' => $skpd_ids]);
+          $query = $query->where(function ($q) use ($skpd_id, $skpd_ids) {
+            $q = $q->where('profil_pendamping.skpd_id', '=', $skpd_id)
+              ->orWhereIn('ref_skpd.id', $skpd_ids);
+          });
+        } else {
+          $query = $query->where('profil_pendamping.skpd_id', '=', $skpd_id);
+        }
+      }
+
+      if (isset($kasatpel->id)) {
+        $request->merge(['req_kasatpel_id' => $kasatpel->id]);
+        $query = $query->where('profil_pendamping.kasatpel_id', $kasatpel->id);
+      }
+
+      if ($request->bulan) {
+        $request->merge(['req_month' => $request->bulan]);
+        $bulan = substr($request->bulan, 0, 2);
+        $tahun = substr($request->bulan, 2, 4);
+        $query = $query->whereMonth('profil_pendamping.created_at', $bulan)
+                        ->whereYear('profil_pendamping.created_at', $tahun)
+                        ->orderBy('profil_pendamping.nama', 'ASC');
+
+      }
+
+      $cache_key = ProfilPendamping::CACHE_TAG . md5(json_encode($request->all()));
+      $cache_time = config('cache.timeout', 60 * 24 * 7);
+      $data = cache()->tags([ProfilPendamping::CACHE_TAG])->remember($cache_key, $cache_time, function () use ($request, $query) {
+        $requestSearchQuery = new RequestSearchQuery($request, $query, [
+          'profil_pendamping.nama',
+          'profil_pendamping.idphl',
+          'profil_pendamping.email',
+          'profil_pendamping.ponsel',
+          'profil_pendamping.alamat',
+          'profil_kasatpel.nama',
+          'ref_skpd.nama',
+        ]);
+        $result = $requestSearchQuery->result();
+        return PendampingIndexResource::collection($result);
+      });
+      return $data;
+          # code...
+    }
+
+    public function searchAll(Request $request)
+  {
+    $skpd_id = $request->get('skpd_id');
+    $cek_skpd = Skpd::find($skpd_id);
+    $query = $request->get('q');
+
+    $cari = $this->pendamping->select([
+        'profil_pendamping.idphl',
+        'profil_pendamping.skpd_id',
+        'profil_pendamping.email',  //map to user->email
+        'profil_pendamping.ponsel', //map to user->ponsel
+        'profil_pendamping.nama as nama_pendamping',
+        'profil_pendamping.id as id_pendamping',
+        'ref_skpd.tahun_aktif',
+      ])
+      ->join('ref_skpd', 'ref_skpd.id', '=', 'profil_pendamping.skpd_id');
+
+    $skpd_ids = $this->mappingSkpd($cek_skpd->kode);
+    $cari = $cari->whereIn('ref_skpd.id', $skpd_ids);
+
+    $cari = $cari->where(function ($q) use ($query) {
+      $q->whereRaw("UPPER(profil_pendamping.nama) like '%" . strtoupper($query) . "%'")
+        ->orWhere("profil_pendamping.idphl", 'like', "%$query%");
+    });
+    if ($request->has('pengganti')) {
+      $currentYear = Carbon::now()->format('Y');
+      $cari = $cari->whereYear('profil_pendamping.created_at', $currentYear);
+    }
+    $rows = $cari->get();
+
+    $result = $rows->map(function ($row) {
+      return [
+        'id' => $row->id_pendamping,
+        'slug_path' => $row->slug_path,
+        'idphl' => $row->idphl,
+        'nama' => $row->nama_pendamping,
+        'email' => $row->email,
+        'ponsel' => $row->ponsel,
+        'skpd_id' => $row->skpd_id,
+        'kode_skpd' => $row->kode_skpd,
+        'nama_skpd' => $row->nama_skpd,
+        'tahun_aktif' => $row->tahun_aktif,
+        'photo' => $row->photo,
+      ];
+    });
+    return [
+      'items' => $result,
+    ];
+  }
+
+    /**
+     * Show the form for creating a new resource.
+     *
+     * @return \Illuminate\Http\Response
+     */
+    public function validator(array $data)
+    {
+      return Validator::make($data, [
+        'pendamping' => 'required',
+        'tambah_peserta' => 'required',
+      ]);
+    }
+
+    /**
+     * Store a newly created resource in storage.
+     *
+     * @param  \Illuminate\Http\Request  $request
+     * @return \Illuminate\Http\Response
+     */
+    public function store(Request $request)
+    {
+        //
+    }
+
+    /**
+     * Display the specified resource.
+     *
+     * @param  int  $id
+     * @return \Illuminate\Http\Response
+     */
+    public function show($pendamping)
+    {
+      $pendamping = ProfilPendamping::findBySlug($pendamping);
+
+    return $pendamping;
+    }
+
+    public function createPenilaian($pendamping)
+    {
+      $pendamping = PendampingHistori::findBySlug($pendamping);
+      if (!$pendamping) abort(403, 'Data yang anda maksud tidak ada!');
+      $penilaian = $this->penilaian->getPenilaianPendamping($record);
+
+      return $penilaian;
+    }
+
+    public function filter(Request $request)
+    {
+      $month = \DB::table('profil_pendamping')
+        ->select([\DB::raw('extract(month from created_at) as bulan'), \DB::raw('extract(month from created_at) as text')])->groupBy(\DB::raw('extract(month from created_at)'));
+      $month = $month->get();
+
+      return $month;
+    }
+
+    /**
+     * Show the form for editing the specified resource.
+     *
+     * @param  int  $id
+     * @return \Illuminate\Http\Response
+     */
+    public function edit($id)
+    {
+        //
+    }
+
+    /**
+     * Update the specified resource in storage.
+     *
+     * @param  \Illuminate\Http\Request  $request
+     * @param  int  $id
+     * @return \Illuminate\Http\Response
+     */
+    public function update(Request $request, $id)
+    {
+        //
+    }
+
+    /**
+     * Remove the specified resource from storage.
+     *
+     * @param  int  $id
+     * @return \Illuminate\Http\Response
+     */
+    public function destroy($id)
+    {
+        //
+    }
+}

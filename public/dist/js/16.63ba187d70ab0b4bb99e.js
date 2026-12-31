@@ -1,0 +1,2 @@
+(window.webpackJsonp=window.webpackJsonp||[]).push([[16],{N0B7:function(n,e,r){"use strict";r.r(e);var a={name:"DashboardAdmin2",components:{DashboardJakpreneur:function(){return r.e(9).then(r.bind(null,"wBEZ"))}}},u=r("KHd+"),o=Object(u.a)(a,(function(){var n=this._self._c;return n("div",[n("dashboard-jakpreneur")],1)}),[],!1,null,null,null);e.default=o.exports}}]);
+//# sourceMappingURL=16.63ba187d70ab0b4bb99e.js.map

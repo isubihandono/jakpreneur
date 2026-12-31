@@ -1,0 +1,390 @@
+<template>
+  <div>
+    <b-card no-body class="m-0">
+      <template slot="header">
+        <h3 class="card-title px-0">
+          Daftar Peserta Pendampingan - {{ _.get(pendampingan, 'nama') }}
+        </h3>
+        <div class="card-options">
+          <b-button
+            size="sm"
+            class="btn-pill btn-youtube mr-1"
+            v-b-tooltip.hover
+            title="Tambah Peserta Pendampingan"
+            @click="tambahPeserta()"
+          >
+            <i class="fe fe-plus"></i>
+          </b-button>
+          <b-button
+            size="sm"
+            class="btn-pill btn-youtube mr-3"
+            v-b-tooltip.hover
+            title="Refresh Data"
+            @click="reloadData()"
+          >
+            <i class="fe fe-refresh-cw"></i>
+          </b-button>
+          <b-button
+            size="sm"
+            class="btn-pill btn-youtube mr-1"
+            v-b-tooltip.hover
+            title="Close Daftar Peserta"
+            @click="$emit('cancelled', true)"
+          >
+            <i class="fe fe-x"></i>
+          </b-button>
+        </div>
+      </template>
+      <b-card-body class="p-0">
+        <ve-loading
+          :active="loading"
+          :is-full-screen="false"
+          spinner="spinner"
+          color="#f46a46"
+          size="65"
+        ></ve-loading>
+        <ve-loading :active="loadingSimpan" :is-full-screen="false">
+          <b-card bg-variant="danger" no-body class="m-0">
+            <b-card-body class="p-0">
+              <b-progress class="m-3">
+                <b-progress-bar variant="danger" :value="100" animated>
+                  <span class="px-5 py-5 text-white">Sedang diproses...</span>
+                </b-progress-bar>
+              </b-progress>
+            </b-card-body>
+          </b-card>
+        </ve-loading>
+        <b-navbar toggleable="sm" type="light" variant="white">
+          <b-navbar-toggle target="nav-collapse"></b-navbar-toggle>
+
+          <b-collapse id="nav-collapse" is-nav>
+            <!-- Right aligned nav items -->
+            <b-navbar-nav class="ml-auto">
+              <b-nav-form @submit.prevent>
+                <b-form-input
+                  size="sm"
+                  class="mr-sm-2"
+                  placeholder="Search"
+                  v-model="searchText"
+                  @keyup.enter="searchData"
+                ></b-form-input>
+                <b-button
+                  size="sm"
+                  class="my-2 my-sm-0 btn-google"
+                  @click.stop="searchData"
+                >
+                  Search
+                </b-button>
+              </b-nav-form>
+            </b-navbar-nav>
+          </b-collapse>
+        </b-navbar>
+        <b-table
+          ref="datatable"
+          striped
+          bordered
+          show-empty
+          responsive
+          no-local-sorting
+          :stacked="stacked"
+          :empty-text="$t('labels.datatables.no_results')"
+          :empty-filtered-text="$t('labels.datatables.no_matched_results')"
+          :fields="fields"
+          :items="dataItems"
+        >
+          <template slot="nomor" slot-scope="row">
+            <span>{{
+              row.index + 1 + (pagination.page - 1) * pagination.perPage
+            }}</span>
+          </template>
+          <template slot="nama" slot-scope="row">
+            <h5>
+              {{ row.item.peserta.nama }}
+            </h5>
+            <b-badge pill class="p-2 btn-orange">{{ row.item.cara }}</b-badge>
+          </template>
+          <template slot="alamat" slot-scope="row">
+            <span> {{ getAlamat(row.item.peserta) }} </span>
+          </template>
+          <template slot="status_absensi" slot-scope="row">
+            <b-badge
+              pill
+              v-if="row.value == 'hadir'"
+              variant="success"
+              class="p-2 shadow text-uppercase"
+            >
+              {{ row.value }}
+            </b-badge>
+            <b-badge
+              pill
+              v-if="row.value == 'absen'"
+              variant="danger"
+              class="p-2 shadow text-uppercase"
+            >
+              {{ row.value }}
+            </b-badge>
+            <b-badge
+              pill
+              v-if="row.value == 'menunggu'"
+              variant="secondary"
+              class="p-2 shadow text-uppercase"
+            >
+              {{ row.value }}
+            </b-badge>
+          </template>
+          <template slot="created_at" slot-scope="row">
+            <span> {{ row.item.created_at }} </span>
+          </template>
+          <template slot="actions" slot-scope="row">
+            <b-button
+              size="sm"
+              variant="danger"
+              @click.stop="deletePeserta(row.item)"
+            >
+              <i class="fe fe-trash"></i>
+            </b-button>
+          </template>
+        </b-table>
+      </b-card-body>
+      <b-card-footer>
+        <b-pagination
+          v-if="pagination.total > pagination.perPage"
+          :total-rows="pagination.total"
+          :per-page="pagination.perPage"
+          v-model="pagination.page"
+          class="justify-content-center"
+          @input="gantiPage"
+        ></b-pagination>
+      </b-card-footer>
+    </b-card>
+    <b-modal
+      size="xl"
+      centered
+      hide-header
+      hide-footer
+      hide-header-close
+      no-close-on-backdrop
+      title="Tambah Peserta"
+      v-model="showSelectorPeserta"
+      content-class="shadow p-0"
+    >
+      <selector-peserta
+        :key="showSelectorPesertaKey"
+        :skpd="selectedSkpd"
+        select-mode="multi"
+        @cancelled="closeSelectorPeserta"
+        @submitted="tambahSelectedPeserta"
+      ></selector-peserta>
+    </b-modal>
+  </div>
+</template>
+
+<script>
+import { createNamespacedHelpers } from 'vuex'
+const appStore = createNamespacedHelpers('app')
+const pendampinganStore = createNamespacedHelpers('pendampinganpeserta')
+
+export default {
+  name: 'PesertaPendampinganList',
+  components: {
+    SelectorPeserta: () =>
+      import(
+        /* webpackChunkName: "backend-pendamping" */ '../parts/SelectorPeserta'
+      )
+  },
+  props: {
+    pendampingan: {
+      type: Object,
+      default: () => {},
+      required: true
+    }
+  },
+  data() {
+    return {
+      stacked: false,
+      searchText: '',
+      showSelectorPeserta: false,
+      showSelectorPesertaKey: 0,
+      selectedSkpd: {},
+      fields: [
+        { key: 'actions', label: 'Aksi', class: 'text-center nowrap' },
+        { key: 'nomor', label: '#' },
+        {
+          key: 'nama',
+          label: 'Nama Peserta',
+          class: 'text-left',
+          sortable: true
+        },
+        {
+          key: 'alamat',
+          label: 'Alamat',
+          class: 'text-left',
+          sortable: false
+        },
+        {
+          key: 'status_absensi',
+          label: 'Status Absensi',
+          class: 'text-center nowrap',
+          sortable: true
+        },
+        {
+          key: 'created_at',
+          label: 'Tanggal Mendaftar',
+          class: 'text-center',
+          sortable: true
+        }
+      ]
+    }
+  },
+  computed: {
+    ...appStore.mapGetters({
+      getStackedStatus: 'getStackedView'
+    }),
+    ...pendampinganStore.mapState({
+      // dataItems: 'items' ,
+      dataItems(state) {
+        return state['items' + this.pendampingan.slug_path]
+      },
+      loading: 'loading',
+      loadingSimpan: 'loadingSimpan',
+      pagination(state) {
+        return state['pagination' + this.pendampingan.slug_path]
+      }
+      // pagination: 'pagination'
+    }),
+    ...pendampinganStore.mapGetters({
+      getItems: 'getItems',
+      getPagination: 'getPagination'
+    })
+  },
+  created() {
+    //jika masih kosong ambil data dari server
+    if (_.isEmpty(this.dataItems)) this.reloadData()
+  },
+  mounted() {
+    this.stacked = this.getStackedStatus
+  },
+  methods: {
+    ...pendampinganStore.mapActions({
+      getDataList: 'queryItems',
+      addPeserta: 'addPesertaMulti',
+      absensiPeserta: 'absensi',
+      hapusPeserta: 'delete'
+    }),
+    ...pendampinganStore.mapMutations({
+      setPage: 'setPage',
+      setPerPage: 'setItemsPerPage'
+    }),
+    getAlamat(item) {
+      let alamat = item.alamat + ' RT ' + item.no_rt + ' RW ' + item.no_rw
+      if (item.domisili_ktp) {
+        alamat +=
+          ', Kel. ' +
+          item.kelurahan +
+          ', Kec. ' +
+          item.kecamatan +
+          ', ' +
+          item.kabupaten +
+          ' ' +
+          _.defaultTo(item.kode_pos, '')
+      } else {
+        alamat =
+          item.domisili_alamat +
+          ' RT ' +
+          item.domisili_rt +
+          ' RW ' +
+          item.domisili_rw +
+          ', Kel. ' +
+          item.domisili_kelurahan +
+          ', Kec. ' +
+          item.domisili_kecamatan +
+          ', ' +
+          item.domisili_kabupaten +
+          ', ' +
+          item.domisili_provinsi +
+          ' ' +
+          _.defaultTo(item.domisili_kodepos, '')
+      }
+      return alamat
+    },
+    gantiPage(item) {
+      this.setPage({ payload: item, model: this.pendampingan.slug_path })
+      this.reloadData()
+    },
+    reloadData() {
+      this.getDataList({
+        model: this.pendampingan.slug_path,
+        search: this.searchText
+      })
+    },
+    searchData() {
+      this.reloadData()
+    },
+    tambahPeserta(item) {
+      //tampilkan popup daftar peserta yang bisa ditambahkan sebagai peserta pelatihan
+      this.showSelectorPesertaKey += 1
+      this.selectedSkpd = _.get(this.$app, 'user.profil.skpd')
+      this.showSelectorPeserta = true
+    },
+    closeSelectorPeserta() {
+      this.showSelectorPeserta = false
+    },
+    tambahSelectedPeserta(items) {
+      //post tambah peserta
+      const args = {
+        model: this.pendampingan.slug_path,
+        peserta_id: items,
+        pendampingan_id: _.get(this.pendampingan, 'id'),
+      }
+      this.addPeserta(args).then(response => {
+        if (!response.status) {
+          this.$app.errorAlert(_.get(response, 'message'))
+        } else {
+          this.$app.noty.success(_.get(response, 'message'))
+        }
+      })
+
+      this.showSelectorPeserta = false
+    },
+    async deletePeserta(item) {
+      const { value: accept } = await this.$app.swal({
+        text:
+          'Anda akan menghapus peserta pendampingan "' +
+          item.peserta.nama +
+          '"',
+        // type: 'warning',
+        title:
+          'Data yang sudah dihapus tidak bisa dikembalikan lagi. Anda yakin?',
+        width: 500,
+        imageUrl: 'https://image.flaticon.com/icons/svg/3014/3014246.svg',
+        imageWidth: '128',
+        imageHeight: '128',
+        showCancelButton: true,
+        cancelButtonText: 'Batal',
+        confirmButtonColor: '#DB4437',
+        confirmButtonText: 'Ya! Hapus.'
+      })
+
+      if (accept) {
+        //menghapus peserta pendampingan tersebut
+        const model = {
+          model: this.pendampingan.slug_path,
+          slug_path: item.slug_path
+        }
+        this.hapusPeserta(model).then(response => {
+          if (!response.status) {
+            this.$app.errorAlert(_.get(response, 'message'))
+          } else {
+            this.$app.noty.success(_.get(response, 'message'))
+          }
+        })
+      }
+    }
+  }
+}
+</script>
+<style lang="css">
+/* .modal-body {
+  padding: 0;
+} */
+</style>
